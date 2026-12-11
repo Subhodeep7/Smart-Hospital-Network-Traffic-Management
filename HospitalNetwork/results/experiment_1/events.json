@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "experimentId": 1,
+    "appliedAt": "2026-10-15T03:48:22.328401Z",
+    "previousProfile": "BASELINE",
+    "newProfile": "BASELINE",
+    "triggerReason": "EXPERIMENT_START",
+    "triggerRiskScore": null,
+    "interfaceName": "s1-eth4",
+    "success": true,
+    "errorMessage": null
+  }
+]

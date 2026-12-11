@@ -1,0 +1,28 @@
+# Maven / Java build artifacts and logs
+HospitalNetwork/backend/target/
+HospitalNetwork/backend/*.log
+*.class
+*.jar
+
+# Runtime state, logs, PIDs, downloaded .deb, compiled ns-3 binary, local deps, and temp scripts
+HospitalNetwork/runtime/
+
+# Local H2 database files
+HospitalNetwork/data/
+
+# Large ns-3 rescue trace recordings (.pcap / NetAnim .xml > 100 MB)
+HospitalNetwork/results/rescue_*/
+
+# Local backup archive
+HospitalNetwork/before_full_integration.zip
+
+# Python caches & virtualenvs
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node & OS files
+node_modules/
+.DS_Store
+Thumbs.db

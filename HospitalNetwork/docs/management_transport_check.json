@@ -1,0 +1,6 @@
+{
+  "endpoint": "http://192.0.2.254:8081/api/health",
+  "successfulRequests": 200,
+  "meanMilliseconds": 6.129689690000184,
+  "maximumMilliseconds": 72.05858500000062
+}

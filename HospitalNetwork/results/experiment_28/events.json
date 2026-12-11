@@ -1,0 +1,26 @@
+[
+  {
+    "id": 64,
+    "experimentId": 28,
+    "appliedAt": "2026-10-15T12:53:26.075217Z",
+    "previousProfile": "ADAPTIVE_RELAX",
+    "newProfile": "ADAPTIVE_PROTECT",
+    "triggerReason": "PREDICTED_CONGESTION",
+    "triggerRiskScore": 0.8596846646223806,
+    "interfaceName": "s1-eth4",
+    "success": true,
+    "errorMessage": null
+  },
+  {
+    "id": 63,
+    "experimentId": 28,
+    "appliedAt": "2026-10-15T12:52:59.096394Z",
+    "previousProfile": "BASELINE",
+    "newProfile": "ADAPTIVE_RELAX",
+    "triggerReason": "EXPERIMENT_START",
+    "triggerRiskScore": null,
+    "interfaceName": "s1-eth4",
+    "success": true,
+    "errorMessage": null
+  }
+]

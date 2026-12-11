@@ -1,0 +1,20 @@
+{
+  "replay": {
+    "status": "OPEN",
+    "runId": "rescue_20261118_194225_29cde0",
+    "mode": "ml-adaptive",
+    "file": "/mnt/c/Users/mitra/Documents/Documents/ComputerNetworks_CaseStudy/HospitalNetwork/results/rescue_20261118_194225_29cde0/ml-adaptive/hospital-ml-adaptive.xml",
+    "pid": 60871,
+    "readyFile": "/mnt/c/Users/mitra/Documents/Documents/ComputerNetworks_CaseStudy/HospitalNetwork/results/rescue_20261118_194225_29cde0/netanim_d0b6a8792a034ec5b423801e83ea9ebd.json",
+    "autoplay": true,
+    "error": null,
+    "kind": "recorded replay"
+  },
+  "nativeAcknowledgement": {
+    "autoplay": true,
+    "loaded": true,
+    "pid": 60871,
+    "trace": "/mnt/c/Users/mitra/Documents/Documents/ComputerNetworks_CaseStudy/HospitalNetwork/results/rescue_20261118_194225_29cde0/ml-adaptive/hospital-ml-adaptive.xml"
+  },
+  "verification": "Loaded and playing hospital topology observed in native NetAnim window; manual saved-run launch verified."
+}

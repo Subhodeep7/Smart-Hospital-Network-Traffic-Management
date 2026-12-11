@@ -1,0 +1,184 @@
+{
+  "manualEvent": {
+    "sequence": 1795004953838601,
+    "class": "ICU",
+    "device": "icu-event",
+    "sentUs": 1795004979776974,
+    "synthetic": true,
+    "source": "10.0.0.1",
+    "receivedUs": 1795004979783231,
+    "delayMs": 6.257
+  },
+  "manualTrial": 51,
+  "matchedTrials": [
+    {
+      "experimentId": 54,
+      "mode": "STATIC",
+      "receivedEvents": 3,
+      "sentEvents": 3,
+      "networkVerification": {
+        "verified": true,
+        "profile": "STATIC_OR_ADAPTIVE_RELAX",
+        "scope": "HTB rates/ceilings, leaf delay and queue limits",
+        "icuReservationMbps": 2
+      },
+      "predictionSources": []
+    },
+    {
+      "experimentId": 53,
+      "mode": "NONE",
+      "receivedEvents": 3,
+      "sentEvents": 3,
+      "networkVerification": {
+        "verified": true,
+        "profile": "BASELINE",
+        "scope": "HTB rates/ceilings, leaf delay and queue limits",
+        "icuReservationMbps": 0
+      },
+      "predictionSources": []
+    },
+    {
+      "experimentId": 52,
+      "mode": "ADAPTIVE",
+      "receivedEvents": 3,
+      "sentEvents": 3,
+      "networkVerification": {
+        "verified": true,
+        "profile": "ADAPTIVE_PROTECT",
+        "scope": "HTB rates/ceilings, leaf delay and queue limits",
+        "icuReservationMbps": 2
+      },
+      "predictionSources": [
+        "FALLBACK_TIMEOUT",
+        "ML_SERVICE"
+      ]
+    }
+  ],
+  "results": [
+    {
+      "experimentId": 54,
+      "mode": "STATIC",
+      "seed": 1843,
+      "duration": 30,
+      "completed": true,
+      "stopError": null,
+      "eventScheduleFractions": [
+        0.1,
+        0.45,
+        0.8
+      ],
+      "manualEvents": 0,
+      "packetP50Ms": 6.2425,
+      "packetP95Ms": 6.5155,
+      "icuThroughputMbps": 0.19441479345365534,
+      "meanJitterMs": 0.09118950420425634,
+      "runtime": "real Mininet packets",
+      "windows": 31,
+      "medianWindowP95Ms": 6.4395,
+      "p95OfWindowP95Ms": 6.82325,
+      "meanLossRate": 0.0,
+      "meanUtilization": 0.6059759082736129,
+      "overload": {
+        "windows": 13,
+        "medianWindowP95Ms": 6.47075,
+        "p95OfWindowP95Ms": 6.82325,
+        "meanLossRate": 0.0,
+        "meanUtilization": 0.9703082162888269
+      }
+    },
+    {
+      "experimentId": 53,
+      "mode": "NONE",
+      "seed": 1843,
+      "duration": 30,
+      "completed": true,
+      "stopError": null,
+      "eventScheduleFractions": [
+        0.1,
+        0.45,
+        0.8
+      ],
+      "manualEvents": 0,
+      "packetP50Ms": 6.4415,
+      "packetP95Ms": 179.58625,
+      "icuThroughputMbps": 0.1929727074781331,
+      "meanJitterMs": 0.6091301779121567,
+      "runtime": "real Mininet packets",
+      "windows": 31,
+      "medianWindowP95Ms": 8.7745,
+      "p95OfWindowP95Ms": 185.69725,
+      "meanLossRate": 0.0002462447672986953,
+      "meanUtilization": 0.6236074617550975,
+      "overload": {
+        "windows": 14,
+        "medianWindowP95Ms": 169.4235,
+        "p95OfWindowP95Ms": 186.85325,
+        "meanLossRate": 0.000545256270447111,
+        "meanUtilization": 0.9731747797536842
+      }
+    },
+    {
+      "experimentId": 52,
+      "mode": "ADAPTIVE",
+      "seed": 1843,
+      "duration": 30,
+      "completed": true,
+      "stopError": null,
+      "eventScheduleFractions": [
+        0.1,
+        0.45,
+        0.8
+      ],
+      "manualEvents": 0,
+      "packetP50Ms": 6.279,
+      "packetP95Ms": 6.4785,
+      "icuThroughputMbps": 0.19433709598991156,
+      "meanJitterMs": 0.0797870060751671,
+      "runtime": "real Mininet packets",
+      "windows": 31,
+      "medianWindowP95Ms": 6.452,
+      "p95OfWindowP95Ms": 6.569,
+      "meanLossRate": 0.0,
+      "meanUtilization": 0.6177860153364497,
+      "overload": {
+        "windows": 14,
+        "medianWindowP95Ms": 6.4235,
+        "p95OfWindowP95Ms": 6.84525,
+        "meanLossRate": 0.0,
+        "meanUtilization": 0.9727240425329314
+      }
+    },
+    {
+      "experimentId": 51,
+      "mode": "STATIC",
+      "seed": 1842,
+      "duration": 30,
+      "completed": true,
+      "stopError": null,
+      "eventScheduleFractions": [
+        0.1,
+        0.45,
+        0.8
+      ],
+      "manualEvents": 1,
+      "packetP50Ms": 6.25175,
+      "packetP95Ms": 6.62075,
+      "icuThroughputMbps": 0.1941515359641743,
+      "meanJitterMs": 0.09681265649772165,
+      "runtime": "real Mininet packets",
+      "windows": 31,
+      "medianWindowP95Ms": 6.453,
+      "p95OfWindowP95Ms": 7.14975,
+      "meanLossRate": 0.0,
+      "meanUtilization": 0.6070815739157516,
+      "overload": {
+        "windows": 13,
+        "medianWindowP95Ms": 6.716,
+        "p95OfWindowP95Ms": 7.38325,
+        "meanLossRate": 0.0,
+        "meanUtilization": 0.9683908624412999
+      }
+    }
+  ],
+  "checkedAt": "2026-11-18T12:31:47Z"
+}

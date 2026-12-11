@@ -1,0 +1,81 @@
+{
+  "trainedAt": "2026-10-15T08:03:04.379123+00:00",
+  "splitExperiments": {
+    "train": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "validation": [
+      10
+    ],
+    "test": [
+      11
+    ]
+  },
+  "featureWindowSeconds": 10,
+  "horizonSeconds": 5,
+  "decisionThreshold": 0.7,
+  "label": "any utilization > 0.85 or ICU sequence-gap loss > 0.01 in next five seconds",
+  "trainingSamples": 282,
+  "results": {
+    "validation": {
+      "samples": 47,
+      "positiveLabels": 30,
+      "precision": 0.9333333333333333,
+      "recall": 0.4666666666666667,
+      "f1": 0.6222222222222222,
+      "aucRoc": 0.9215686274509803,
+      "confusionMatrix": [
+        [
+          16,
+          1
+        ],
+        [
+          16,
+          14
+        ]
+      ]
+    },
+    "test": {
+      "samples": 47,
+      "positiveLabels": 30,
+      "precision": 0.9545454545454546,
+      "recall": 0.7,
+      "f1": 0.8076923076923077,
+      "aucRoc": 0.8823529411764706,
+      "confusionMatrix": [
+        [
+          16,
+          1
+        ],
+        [
+          9,
+          21
+        ]
+      ]
+    }
+  },
+  "featureImportances": {
+    "util_mean": 0.1313157159686842,
+    "util_std": 0.038984013720377846,
+    "util_max": 0.0253523928190517,
+    "icu_delay_mean": 0.06754235633404868,
+    "icu_delay_std": 0.057516688506671014,
+    "icu_delay_p95": 0.06702727575693758,
+    "icu_jitter_mean": 0.07206182199142452,
+    "icu_jitter_std": 0.07227160225771473,
+    "icu_loss_mean": 0.02370815215853753,
+    "icu_loss_max": 0.031748782377857145,
+    "lab_throughput_mean": 0.07136175048656965,
+    "guest_throughput_mean": 0.09418894195149397,
+    "queue_backlog_mean": 0.08123644690526138,
+    "queue_backlog_max": 0.1656840587653702,
+    "window_size": 0.0
+  },
+  "limitations": "Same emulated topology and workload family; independent trials, not clinical or cross-network validation.",
+  "modelVersion": "rf-0908c3ea88"
+}

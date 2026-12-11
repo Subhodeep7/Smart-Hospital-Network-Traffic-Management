@@ -1,0 +1,31 @@
+{
+  "experimentId": 56,
+  "mode": "ADAPTIVE",
+  "seed": 42,
+  "duration": 90,
+  "completed": false,
+  "stopError": null,
+  "eventScheduleFractions": [
+    0.1,
+    0.45,
+    0.8
+  ],
+  "manualEvents": 0,
+  "packetP50Ms": 6.2735,
+  "packetP95Ms": 6.4775,
+  "icuThroughputMbps": 0.19649451180887778,
+  "meanJitterMs": 0.09770634269193154,
+  "runtime": "real Mininet packets",
+  "windows": 49,
+  "medianWindowP95Ms": 6.4635,
+  "p95OfWindowP95Ms": 6.6825,
+  "meanLossRate": 0.0,
+  "meanUtilization": 0.7286789381279387,
+  "overload": {
+    "windows": 30,
+    "medianWindowP95Ms": 6.434,
+    "p95OfWindowP95Ms": 6.64975,
+    "meanLossRate": 0.0,
+    "meanUtilization": 0.9858026806179695
+  }
+}

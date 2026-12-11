@@ -1,0 +1,41 @@
+{
+  "NONE": {
+    "trials": [
+      18,
+      23,
+      25
+    ],
+    "medianOverloadWindowP95Ms": 174.739,
+    "minTrialOverloadMedianMs": 166.7545,
+    "maxTrialOverloadMedianMs": 175.34175,
+    "medianWholeTrialWindowP95Ms": 7.32075,
+    "meanWindowGapLossPercent": 0.10813157004608966,
+    "meanUtilizationPercent": 62.61557646670447
+  },
+  "STATIC": {
+    "trials": [
+      17,
+      21,
+      26
+    ],
+    "medianOverloadWindowP95Ms": 6.84775,
+    "minTrialOverloadMedianMs": 6.83,
+    "maxTrialOverloadMedianMs": 7.30525,
+    "medianWholeTrialWindowP95Ms": 6.47925,
+    "meanWindowGapLossPercent": 0.0,
+    "meanUtilizationPercent": 62.79576957210487
+  },
+  "ADAPTIVE": {
+    "trials": [
+      19,
+      20,
+      24
+    ],
+    "medianOverloadWindowP95Ms": 6.908,
+    "minTrialOverloadMedianMs": 6.72025,
+    "maxTrialOverloadMedianMs": 7.3315,
+    "medianWholeTrialWindowP95Ms": 6.473,
+    "meanWindowGapLossPercent": 0.0,
+    "meanUtilizationPercent": 62.52136909389749
+  }
+}

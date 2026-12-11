@@ -1,0 +1,1 @@
+[ICU Sender] dest=10.0.0.254:5005 rate=200kbps interval=8.0ms payload=200B

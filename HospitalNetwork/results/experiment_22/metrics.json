@@ -1,0 +1,22 @@
+[
+  {
+    "icuPacketsReceived": 50,
+    "icuPacketsExpected": 50,
+    "icuDelayMeanMs": 6.799175,
+    "icuDelayP95Ms": 7.692,
+    "icuJitterMs": 0.201750188030462,
+    "icuLossRate": 0,
+    "experimentId": 22,
+    "windowStart": "2026-10-15T08:32:14+00:00",
+    "bottleneckUtilization": 0.13976530919883087,
+    "labThroughputMbps": 0.4467455728397652,
+    "guestThroughputMbps": 0.7901196795063338,
+    "queueBacklogBytes": 1756,
+    "queueBacklogPackets": 2,
+    "qdiscBytesSent": 114427,
+    "qdiscDrops": 0,
+    "qdiscOverlimits": 24,
+    "activePolicy": "BASELINE",
+    "phase": "LOW LOAD"
+  }
+]

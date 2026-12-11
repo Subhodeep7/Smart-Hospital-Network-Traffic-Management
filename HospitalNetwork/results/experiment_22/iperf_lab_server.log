@@ -1,0 +1,11 @@
+-----------------------------------------------------------
+Server listening on 5201 (test #1)
+-----------------------------------------------------------
+Accepted connection from 10.0.0.2, port 52282
+[  7] local 10.0.0.4 port 5201 connected to 10.0.0.2 port 52296
+[ ID] Interval           Transfer     Bitrate
+[  7]   0.00-0.69   sec  83.2 KBytes   988 Kbits/sec                  
+- - - - - - - - - - - - - - - - - - - - - - - - -
+[ ID] Interval           Transfer     Bitrate
+[  7]   0.00-0.69   sec  83.2 KBytiperf3: interrupt - the server has terminated
+es   988 Kbits/sec                  receiver

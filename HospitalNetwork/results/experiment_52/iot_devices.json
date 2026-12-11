@@ -1,0 +1,62 @@
+[
+  {
+    "device": {
+      "id": "icu-01",
+      "label": "ICU monitor (synthetic pulse)",
+      "unit": "bpm",
+      "trafficClass": "ICU / h1"
+    },
+    "latest": {
+      "id": 9540,
+      "experimentId": 52,
+      "deviceId": "icu-01",
+      "sequenceNumber": 30,
+      "sensorValue": 66.95,
+      "sentAt": "2026-11-18T12:30:40.927751Z",
+      "receivedAt": "2026-11-18T12:30:40.934170Z",
+      "networkDelayMs": 6.419,
+      "sourceIp": "10.0.0.1"
+    },
+    "status": "ONLINE"
+  },
+  {
+    "device": {
+      "id": "lab-01",
+      "label": "Lab temperature sensor",
+      "unit": "\u00b0C",
+      "trafficClass": "LAB / h2"
+    },
+    "latest": {
+      "id": 9541,
+      "experimentId": 52,
+      "deviceId": "lab-01",
+      "sequenceNumber": 30,
+      "sensorValue": 3.52,
+      "sentAt": "2026-11-18T12:30:40.928540Z",
+      "receivedAt": "2026-11-18T12:30:40.934821Z",
+      "networkDelayMs": 6.281,
+      "sourceIp": "10.0.0.2"
+    },
+    "status": "ONLINE"
+  },
+  {
+    "device": {
+      "id": "room-01",
+      "label": "Room temperature sensor",
+      "unit": "\u00b0C",
+      "trafficClass": "GUEST / h3"
+    },
+    "latest": {
+      "id": 9542,
+      "experimentId": 52,
+      "deviceId": "room-01",
+      "sequenceNumber": 30,
+      "sensorValue": 22.2,
+      "sentAt": "2026-11-18T12:30:40.936552Z",
+      "receivedAt": "2026-11-18T12:30:40.942752Z",
+      "networkDelayMs": 6.2,
+      "sourceIp": "10.0.0.3"
+    },
+    "status": "ONLINE"
+  }
+]

@@ -1,0 +1,4 @@
+IoT gateway listening on 10.0.0.254:5010
+Gateway forwarding failed (reading dropped): [Errno 104] Connection reset by peer
+Gateway forwarding failed (reading dropped): [Errno 104] Connection reset by peer
+Gateway forwarding failed (reading dropped): [Errno 104] Connection reset by peer

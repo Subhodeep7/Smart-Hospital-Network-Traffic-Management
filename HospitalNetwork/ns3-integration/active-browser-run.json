@@ -1,0 +1,39 @@
+{
+  "busy": false,
+  "phase": "COMPLETE",
+  "runId": "run_20261118_034719_7a631f",
+  "error": null,
+  "replay": {
+    "status": "OPEN",
+    "runId": "run_20261118_034719_7a631f",
+    "mode": "ml-adaptive",
+    "file": "/home/mitra/Hospital_IoT_QoS_ns3_demo/Hospital_IoT_QoS_ns3_demo/results/run_20261118_034719_7a631f/ml-adaptive/hospital-ml-adaptive.xml",
+    "pid": 5178,
+    "autoplay": true,
+    "error": null
+  },
+  "available": true,
+  "runs": [
+    "run_20261118_034719_7a631f",
+    "run_20261118_034313_9b285f",
+    "run_20261118_032916_0b03f6",
+    "run_20261118_030300_2fb955",
+    "run_20261118_030228_d0c15e",
+    "run_20261118_030156_19900b",
+    "run_20261118_024021_6acd0f",
+    "run_20261118_023937_3ee9c4",
+    "original_verified",
+    "netanim_presentation",
+    "netanim_ml_verified",
+    "netanim_ml_final",
+    "netanim_ml_connected",
+    "hospital_verified",
+    "hospital_comparison",
+    "fallback_verified",
+    "check_ml_20_v4",
+    "check_ml_20_v3",
+    "check_ml_20_v2",
+    "check_ml_20",
+    "check_hospital_60"
+  ]
+}

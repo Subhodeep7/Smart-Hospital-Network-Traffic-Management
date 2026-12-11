@@ -1,0 +1,24 @@
+class htb 1:1 root rate 10Mbit ceil 10Mbit burst 1600b cburst 1600b 
+ Sent 47377864 bytes 40595 pkt (dropped 0, overlimits 10424 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 13771 borrowed: 0 giants: 0
+ tokens: 1075 ctokens: 1075
+
+class htb 1:10 parent 1:1 leaf 10: prio 0 rate 2Mbit ceil 6Mbit burst 1600b cburst 1600b 
+ Sent 1826073 bytes 7568 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 242b 1p requeues 0
+ lended: 7568 borrowed: 0 giants: 0
+ tokens: 84875 ctokens: 28292
+
+class htb 1:20 parent 1:1 leaf 20: prio 1 rate 4Mbit ceil 8Mbit burst 1600b cburst 1600b 
+ Sent 25245864 bytes 18404 pkt (dropped 0, overlimits 6359 requeues 0) 
+ backlog 1266b 1p requeues 0
+ lended: 12752 borrowed: 5652 giants: 0
+ tokens: 1540 ctokens: 9093
+
+class htb 1:30 parent 1:1 leaf 30: prio 2 rate 500Kbit ceil 4Mbit burst 1600b cburst 1600b 
+ Sent 20305927 bytes 14623 pkt (dropped 53, overlimits 4093 requeues 0) 
+ backlog 1514b 1p requeues 0
+ lended: 3003 borrowed: 8119 giants: 0
+ tokens: -371389 ctokens: 2687
+

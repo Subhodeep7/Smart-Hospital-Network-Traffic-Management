@@ -1,0 +1,67 @@
+{
+  "run": "run_20261118_034719_7a631f",
+  "modelVersion": "rf-0908c3ea88",
+  "modelUnchanged": true,
+  "modes": {
+    "baseline": {
+      "telemetrySeconds": 61,
+      "flows": 13,
+      "maxQueuePackets": 120,
+      "queueDrops": 76,
+      "pcapCheck": {
+        "icuPacketsIndependentlyDecoded": 7481,
+        "maxMeasurementErrorMs": 0.0008810000031900245,
+        "toleranceMs": 0.0011,
+        "reason": "PCAP capture timestamps have microsecond resolution"
+      }
+    },
+    "static": {
+      "telemetrySeconds": 61,
+      "flows": 13,
+      "maxQueuePackets": 119,
+      "queueDrops": 53,
+      "pcapCheck": {
+        "icuPacketsIndependentlyDecoded": 7496,
+        "maxMeasurementErrorMs": 0.0009420000033264486,
+        "toleranceMs": 0.0011,
+        "reason": "PCAP capture timestamps have microsecond resolution"
+      }
+    },
+    "ml-adaptive": {
+      "telemetrySeconds": 61,
+      "flows": 13,
+      "maxQueuePackets": 119,
+      "queueDrops": 53,
+      "pcapCheck": {
+        "icuPacketsIndependentlyDecoded": 7496,
+        "maxMeasurementErrorMs": 0.0009420000033264486,
+        "toleranceMs": 0.0011,
+        "reason": "PCAP capture timestamps have microsecond resolution"
+      },
+      "livePredictorCalls": 52,
+      "featureParity": true,
+      "responseParity": true,
+      "actuatorAcknowledgements": 61,
+      "weightChanges": [
+        {
+          "time_s": 45.0,
+          "risk": "0.74042744440955",
+          "action": "PREDICTED_CONGESTION",
+          "weights": "7:2:1"
+        }
+      ]
+    },
+    "threshold-demo": {
+      "telemetrySeconds": 61,
+      "flows": 13,
+      "maxQueuePackets": 120,
+      "queueDrops": 14,
+      "pcapCheck": {
+        "icuPacketsIndependentlyDecoded": 7499,
+        "maxMeasurementErrorMs": 0.000942000001391996,
+        "toleranceMs": 0.0011,
+        "reason": "PCAP capture timestamps have microsecond resolution"
+      }
+    }
+  }
+}

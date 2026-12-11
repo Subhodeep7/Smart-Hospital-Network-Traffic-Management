@@ -1,0 +1,139 @@
+{
+  "chunks": [
+    {
+      "id": "features",
+      "path": "ml-service/train.py",
+      "line": 21,
+      "code": "def extract_features(window):\n    def values(key):return [float(r[key]) for r in window if r.get(key) is not None]\n    def mean(v):return float(np.mean(v)) if v else 0.\n    def std(v):return float(np.std(v)) if len(v)>1 else 0.\n    def maxv(v):return float(max(v)) if v else 0.\n    u=values('bottleneckUtilization');d=values('icuDelayMeanMs');j=values('icuJitterMs');l=values('icuLossRate');q=values('queueBacklogBytes')\n    return [mean(u),std(u),maxv(u),mean(d),std(d),mean(values('icuDelayP95Ms')),mean(j),std(j),mean(l),maxv(l),\n        mean(values('labThroughputMbps')),mean(values('guestThroughputMbps')),mean(q),maxv(q),len(window)]"
+    },
+    {
+      "id": "label",
+      "path": "ml-service/train.py",
+      "line": 31,
+      "code": "def compute_label(future):\n    return int(any((r.get('bottleneckUtilization') or 0)>.85 or (r.get('icuLossRate') or 0)>.01 for r in future))"
+    },
+    {
+      "id": "training",
+      "path": "ml-service/train.py",
+      "line": 67,
+      "code": "    clf=RandomForestClassifier(n_estimators=100,max_depth=8,min_samples_leaf=3,class_weight='balanced',random_state=seed,n_jobs=2)\n    clf.fit(X,y)"
+    },
+    {
+      "id": "inference",
+      "path": "ml-service/serve.py",
+      "line": 51,
+      "code": "                vector=[float(payload[name]) for name in features]\n                if not all(math.isfinite(x) for x in vector):raise ValueError('Features must be finite')\n                probability=model.predict_proba(np.array([vector],dtype=np.float32))[0]\n                classes=list(model.classes_)\n                risk=float(probability[classes.index(1)]) if 1 in classes else 0.\n                self.send(200,{'congestion_risk':risk,'congestion_predicted':risk>=.7,\n                    'model_loaded':True,'model_version':metadata['modelVersion']})"
+    },
+    {
+      "id": "policy",
+      "path": "ns3-integration/ml_adapter.py",
+      "line": 46,
+      "code": "class Policy:\n    def __init__(self,cfg):\n        self.cfg=cfg; self.state='NORMAL'; self.high=self.low=0\n        self.cooldown=None; self.weights=STATIC\n    def fallback(self):\n        self.state='NORMAL'; self.high=self.low=0; self.cooldown=None; self.weights=STATIC\n        return 'ML_UNAVAILABLE_STATIC_FALLBACK'\n    def consume(self,risk,t):\n        c=self.cfg\n        if self.state=='NORMAL':\n            self.high=self.high+1 if risk>=c['qos.risk-threshold-high'] else 0\n            if self.high>=c['qos.high-risk-consecutive']:\n                self.weights=PROTECTED; self.state='CONGESTION_RISK'; self.high=self.low=0\n                return 'PREDICTED_CONGESTION'\n        elif self.state=='CONGESTION_RISK':\n            self.low=self.low+1 if risk<c['qos.risk-threshold-low'] else 0\n            if self.low>=c['qos.low-risk-consecutive']:\n                self.state='COOLDOWN'; self.cooldown=t; self.high=0\n                return 'ENTER_COOLDOWN'\n        else:\n            self.high=self.high+1 if risk>=c['qos.risk-threshold-high'] else 0\n            if self.high>=c['qos.high-risk-consecutive']:\n                self.state='CONGESTION_RISK'; self.high=self.low=0; self.cooldown=None\n                return 'RENEWED_CONGESTION'\n            if risk<c['qos.risk-threshold-low'] and t>=self.cooldown+c['qos.cooldown-dwell-seconds']:\n                self.weights=STATIC; self.state='NORMAL'; self.high=self.low=0; self.cooldown=None\n                return 'COOLDOWN_EXPIRED'\n        return 'HOLD'"
+    },
+    {
+      "id": "measurements",
+      "path": "simulation/icu_receiver.py",
+      "line": 34,
+      "code": "    def receive(self):\n        while self.running:\n            try:\n                data, _ = self.sock.recvfrom(4096)\n            except socket.timeout:\n                continue\n            except OSError:\n                break\n            if len(data) < 16:\n                continue\n            sequence, sent_us = struct.unpack_from('!QQ', data)\n            received = time.time()\n            delay = (received * 1e6 - sent_us) / 1000\n            if not 0 <= delay <= 60000:\n                continue\n            with self.lock:\n                if sequence in self.seen:\n                    continue\n                self.seen.add(sequence)\n                self.delays.append(delay)\n                self.received_bytes += len(data)\n                self.recent.append({'sequence': sequence, 'class': 'ICU', 'source': '10.0.0.1',\n                    'sentUs': sent_us, 'receivedUs': round(received * 1e6), 'delayMs': delay})\n                if self.previous_transit is not None:\n                    self.jitter += (abs(delay-self.previous_transit)-self.jitter)/16\n                self.previous_transit = delay\n                self.windows[int(received)].append((sequence, delay, self.jitter, len(data)))\n\n    def evidence(self):\n        with self.lock:\n            delays = sorted(self.delays)\n            return {'packets': list(self.recent), 'windows': list(self.measured_windows), 'received': len(delays),\n                'p50Ms': delays[max(0, math.ceil(len(delays)*.5)-1)] if delays else None,\n                'p95Ms': delays[max(0, math.ceil(len(delays)*.95)-1)] if delays else None,\n                'throughputMbps': self.received_bytes*8/max(.001,time.monotonic()-self.started)/1e6,\n                'scope': 'All received ICU stream packets since collector start; UDP payload throughput'}\n\n    def take(self, second):\n        with self.lock:\n            packets = self.windows.pop(second, [])\n        delays = sorted(p[1] for p in packets)\n        with self.lock:\n            self.measured_windows.append({'windowStart': time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime(second)),\n                'icuDelayP50Ms': delays[max(0, math.ceil(len(delays)*.5)-1)] if delays else None,\n                'icuPayloadMbps': sum(p[3] for p in packets)*8/1e6})\n        highest = max((p[0] for p in packets), default=self.last_sequence)\n        expected = max(len(packets), highest - self.last_sequence)\n        self.last_sequence = max(self.last_sequence, highest)\n        # Sequence-gap estimate: delayed/reordered packets can move between windows.\n        return {'icuPacketsReceived': len(packets), 'icuPacketsExpected': expected,\n            'icuDelayMeanMs': sum(delays)/len(delays) if delays else None,\n            'icuDelayP95Ms': delays[max(0, math.ceil(len(delays)*.95)-1)] if delays else None,\n            'icuJitterMs': sum(p[2] for p in packets)/len(packets) if packets else None,\n            'icuLossRate': max(0, 1-len(packets)/expected) if expected else None}"
+    },
+    {
+      "id": "ns3measurements",
+      "path": "ns3-integration/instrumentation.h",
+      "line": 10,
+      "code": "void IcuRx(Ptr<const Packet> p, const Address&) {\n  SeqTsSizeHeader header;\n  NS_ABORT_MSG_IF(!p->PeekHeader(header), \"ICU measurement header missing\");\n  double delay=(Simulator::Now()-header.GetTs()).GetNanoSeconds()/1e6;\n  if (g_previousTransit>=0) g_jitter+=(std::abs(delay-g_previousTransit)-g_jitter)/16;\n  g_previousTransit=delay; g_jitterSum+=g_jitter;\n  g_delays.push_back(delay); g_windowHighest=std::max(g_windowHighest,uint64_t(header.GetSeq())+1);\n}\n// Normalize framing to the Ethernet byte accounting used by the Linux training\n// collector: PPP(2) -> Ethernet(14); qdisc item already contains the IPv4 header.\nvoid LabIngress(Ptr<const Packet> p) { g_labBytes+=p->GetSize()-2+14; }\nvoid GuestIngress(Ptr<const Packet> p) { g_guestBytes+=p->GetSize()-2+14; }\nvoid RootDequeue(Ptr<const QueueDiscItem> item) { g_sentBytes+=item->GetSize()+14; }"
+    },
+    {
+      "id": "featuresJava",
+      "path": "backend/src/main/java/com/hospitalnet/prediction/PredictionClient.java",
+      "line": 131,
+      "code": "    private Map<String, Object> buildFeatures(List<TelemetryRecord> window) {\n        Map<String, Object> f = new HashMap<>();\n\n        // Utilization stats\n        double[] utils = window.stream()\n                .filter(r -> r.getBottleneckUtilization() != null)\n                .mapToDouble(TelemetryRecord::getBottleneckUtilization).toArray();\n        f.put(\"util_mean\", mean(utils));\n        f.put(\"util_std\",  std(utils));\n        f.put(\"util_max\",  max(utils));\n\n        // ICU delay stats\n        double[] icuDelay = window.stream()\n                .filter(r -> r.getIcuDelayMeanMs() != null)\n                .mapToDouble(TelemetryRecord::getIcuDelayMeanMs).toArray();\n        f.put(\"icu_delay_mean\", mean(icuDelay));\n        f.put(\"icu_delay_std\",  std(icuDelay));\n        f.put(\"icu_delay_p95\",  window.stream()\n                .filter(r -> r.getIcuDelayP95Ms() != null)\n                .mapToDouble(TelemetryRecord::getIcuDelayP95Ms).average().orElse(0.0));\n\n        // ICU jitter\n        double[] jitter = window.stream()\n                .filter(r -> r.getIcuJitterMs() != null)\n                .mapToDouble(TelemetryRecord::getIcuJitterMs).toArray();\n        f.put(\"icu_jitter_mean\", mean(jitter));\n        f.put(\"icu_jitter_std\",  std(jitter));\n\n        // ICU loss\n        double[] loss = window.stream()\n                .filter(r -> r.getIcuLossRate() != null)\n                .mapToDouble(TelemetryRecord::getIcuLossRate).toArray();\n        f.put(\"icu_loss_mean\", mean(loss));\n        f.put(\"icu_loss_max\",  max(loss));\n\n        // TCP throughput\n        double[] labThroughput = window.stream()\n                .filter(r -> r.getLabThroughputMbps() != null)\n                .mapToDouble(TelemetryRecord::getLabThroughputMbps).toArray();\n        f.put(\"lab_throughput_mean\", mean(labThroughput));\n\n        double[] guestThroughput = window.stream()\n                .filter(r -> r.getGuestThroughputMbps() != null)\n                .mapToDouble(TelemetryRecord::getGuestThroughputMbps).toArray();\n        f.put(\"guest_throughput_mean\", mean(guestThroughput));\n\n        // Queue stats\n        double[] qBacklog = window.stream()\n                .filter(r -> r.getQueueBacklogBytes() != null)\n                .mapToDouble(r -> r.getQueueBacklogBytes().doubleValue()).toArray();\n        f.put(\"queue_backlog_mean\", mean(qBacklog));\n        f.put(\"queue_backlog_max\",  max(qBacklog));\n\n        f.put(\"window_size\", window.size());\n        return f;\n    }"
+    },
+    {
+      "id": "bridge",
+      "path": "ns3-integration/rescue_live.h",
+      "line": 6,
+      "code": "void LiveReceive(Ptr<Socket> socket) {\n  while(auto packet=socket->Recv()) {\n    std::string body(packet->GetSize(),'\\0');\n    packet->CopyData(reinterpret_cast<uint8_t*>(body.data()),body.size());\n    std::istringstream input(body); uint64_t seq; double temperature,humidity,sent;\n    if(!(input>>seq>>temperature>>humidity>>sent)) continue;\n    double received=Simulator::Now().GetSeconds()*1000;\n    std::cout<<\"EVENT {\\\"type\\\":\\\"receive\\\",\\\"seq\\\":\"<<seq<<\",\\\"temperature\\\":\"<<temperature\n      <<\",\\\"humidity\\\":\"<<humidity<<\",\\\"sentSimMs\\\":\"<<std::setprecision(17)<<sent\n      <<\",\\\"receivedSimMs\\\":\"<<received<<\",\\\"delayMs\\\":\"<<received-sent<<\"}\"<<std::endl;\n  }\n}"
+    }
+  ],
+  "metadata": {
+    "trainedAt": "2026-10-15T08:03:04.379123+00:00",
+    "splitExperiments": {
+      "train": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "validation": [
+        10
+      ],
+      "test": [
+        11
+      ]
+    },
+    "featureWindowSeconds": 10,
+    "horizonSeconds": 5,
+    "decisionThreshold": 0.7,
+    "label": "any utilization > 0.85 or ICU sequence-gap loss > 0.01 in next five seconds",
+    "trainingSamples": 282,
+    "results": {
+      "validation": {
+        "samples": 47,
+        "positiveLabels": 30,
+        "precision": 0.9333333333333333,
+        "recall": 0.4666666666666667,
+        "f1": 0.6222222222222222,
+        "aucRoc": 0.9215686274509803,
+        "confusionMatrix": [
+          [
+            16,
+            1
+          ],
+          [
+            16,
+            14
+          ]
+        ]
+      },
+      "test": {
+        "samples": 47,
+        "positiveLabels": 30,
+        "precision": 0.9545454545454546,
+        "recall": 0.7,
+        "f1": 0.8076923076923077,
+        "aucRoc": 0.8823529411764706,
+        "confusionMatrix": [
+          [
+            16,
+            1
+          ],
+          [
+            9,
+            21
+          ]
+        ]
+      }
+    },
+    "featureImportances": {
+      "util_mean": 0.1313157159686842,
+      "util_std": 0.038984013720377846,
+      "util_max": 0.0253523928190517,
+      "icu_delay_mean": 0.06754235633404868,
+      "icu_delay_std": 0.057516688506671014,
+      "icu_delay_p95": 0.06702727575693758,
+      "icu_jitter_mean": 0.07206182199142452,
+      "icu_jitter_std": 0.07227160225771473,
+      "icu_loss_mean": 0.02370815215853753,
+      "icu_loss_max": 0.031748782377857145,
+      "lab_throughput_mean": 0.07136175048656965,
+      "guest_throughput_mean": 0.09418894195149397,
+      "queue_backlog_mean": 0.08123644690526138,
+      "queue_backlog_max": 0.1656840587653702,
+      "window_size": 0.0
+    },
+    "limitations": "Same emulated topology and workload family; independent trials, not clinical or cross-network validation.",
+    "modelVersion": "rf-0908c3ea88"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "checkedAt": "2026-10-15T13:11:34.242702+00:00",
+  "passed": true,
+  "backendTests": 19,
+  "completeReferenceTrials": [
+    17,
+    18,
+    19,
+    20,
+    21,
+    23,
+    24,
+    25,
+    26
+  ],
+  "verifiedAdaptiveTransitions": [
+    19,
+    20,
+    24
+  ],
+  "modelVersion": "rf-0908c3ea88",
+  "networkAgent": "Linux Mininet + Open vSwitch + tc",
+  "referenceImageServed": true,
+  "threeIoTDevicesInEveryReferenceTrial": true
+}

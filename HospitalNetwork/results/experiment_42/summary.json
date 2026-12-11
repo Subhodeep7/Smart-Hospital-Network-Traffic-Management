@@ -1,0 +1,21 @@
+{
+  "experimentId": 42,
+  "mode": "NONE",
+  "seed": 42,
+  "duration": 60,
+  "completed": true,
+  "stopError": null,
+  "runtime": "real Mininet packets",
+  "windows": 62,
+  "medianWindowP95Ms": 6.395,
+  "p95OfWindowP95Ms": 191.889,
+  "meanLossRate": 0.01209110770713608,
+  "meanUtilization": 0.626646803427848,
+  "overload": {
+    "windows": 28,
+    "medianWindowP95Ms": 154.41625,
+    "p95OfWindowP95Ms": 197.276,
+    "meanLossRate": 0.022842886819731602,
+    "meanUtilization": 0.979886818933062
+  }
+}

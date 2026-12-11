@@ -1,0 +1,38 @@
+[
+  {
+    "id": 104,
+    "experimentId": 44,
+    "appliedAt": "2026-11-17T01:57:38.846575Z",
+    "previousProfile": "STATIC_HTB",
+    "newProfile": "ADAPTIVE_PROTECT",
+    "triggerReason": "PREDICTED_CONGESTION",
+    "triggerRiskScore": 0.7588175113098591,
+    "interfaceName": "s1-eth4",
+    "success": true,
+    "errorMessage": null
+  },
+  {
+    "id": 103,
+    "experimentId": 44,
+    "appliedAt": "2026-11-17T01:57:24.078428Z",
+    "previousProfile": "ADAPTIVE_RELAX",
+    "newProfile": "STATIC_HTB",
+    "triggerReason": "ML_UNAVAILABLE_STATIC_FALLBACK",
+    "triggerRiskScore": 0.3428897084387609,
+    "interfaceName": "s1-eth4",
+    "success": true,
+    "errorMessage": null
+  },
+  {
+    "id": 102,
+    "experimentId": 44,
+    "appliedAt": "2026-11-17T01:57:10.561488Z",
+    "previousProfile": "BASELINE",
+    "newProfile": "ADAPTIVE_RELAX",
+    "triggerReason": "EXPERIMENT_START",
+    "triggerRiskScore": null,
+    "interfaceName": "s1-eth4",
+    "success": true,
+    "errorMessage": null
+  }
+]

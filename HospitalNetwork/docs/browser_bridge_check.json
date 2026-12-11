@@ -1,0 +1,6 @@
+{
+  "requests": 40,
+  "passed": 40,
+  "listen": "127.0.0.1:8083",
+  "transport": "WSL stdio to Linux loopback management endpoint"
+}

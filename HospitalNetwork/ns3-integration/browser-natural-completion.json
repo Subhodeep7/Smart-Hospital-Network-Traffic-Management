@@ -1,0 +1,33 @@
+{
+  "passed": true,
+  "runId": "run_20261118_034313_9b285f",
+  "replay": {
+    "status": "FINISHED",
+    "runId": "run_20261118_034313_9b285f",
+    "mode": "ml-adaptive",
+    "file": "/home/mitra/Hospital_IoT_QoS_ns3_demo/Hospital_IoT_QoS_ns3_demo/results/run_20261118_034313_9b285f/ml-adaptive/hospital-ml-adaptive.xml",
+    "pid": 4365,
+    "autoplay": true,
+    "error": null
+  },
+  "livePredictorCalls": 52,
+  "changes": [
+    {
+      "time": "45.0",
+      "risk": "0.7404274444095499",
+      "weights": "7:2:1"
+    }
+  ],
+  "jsErrors": [],
+  "checks": [
+    "live button starts ns-3",
+    "native exact-trace acknowledgement",
+    "autoplay",
+    "results hidden during playback",
+    "results appear after replay",
+    "52 live predictions and controller acknowledgements",
+    "nine comparison rows",
+    "audit download",
+    "desktop and mobile layout"
+  ]
+}

@@ -1,0 +1,200 @@
+[
+  {
+    "id": 692,
+    "experimentId": 52,
+    "predictedAt": "2026-11-18T12:30:40.248203Z",
+    "congestionRisk": 0.4172510525693439,
+    "congestionPredicted": false,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 52,
+    "inputFeaturesJson": "{\"util_max\":0.9981288124734579,\"icu_delay_mean\":6.3314544,\"icu_jitter_std\":0.03516566431235712,\"icu_delay_std\":0.04199949893796361,\"icu_delay_p95\":6.4682,\"icu_jitter_mean\":0.08762881964702914,\"icu_loss_mean\":0.0,\"guest_throughput_mean\":2.242054525748059,\"util_std\":0.1968381948464162,\"window_size\":10,\"util_mean\":0.4148791982600219,\"icu_loss_max\":0.0,\"lab_throughput_mean\":1.5493102819307834,\"queue_backlog_mean\":17473.9,\"queue_backlog_max\":147255.0}"
+  },
+  {
+    "id": 691,
+    "experimentId": 52,
+    "predictedAt": "2026-11-18T12:30:39.187897Z",
+    "congestionRisk": 0.35689640969749353,
+    "congestionPredicted": false,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 97,
+    "inputFeaturesJson": "{\"util_max\":1.0,\"icu_delay_mean\":6.329877999999999,\"icu_jitter_std\":0.031277045743815325,\"icu_delay_std\":0.04297742768477437,\"icu_delay_p95\":6.4724,\"icu_jitter_mean\":0.08733732354734983,\"icu_loss_mean\":0.0,\"guest_throughput_mean\":2.4563612503085186,\"util_std\":0.29728337245299596,\"window_size\":10,\"util_mean\":0.5465076376331716,\"icu_loss_max\":0.0,\"lab_throughput_mean\":2.5972859231228806,\"queue_backlog_mean\":43565.1,\"queue_backlog_max\":147255.0}"
+  },
+  {
+    "id": 690,
+    "experimentId": 52,
+    "predictedAt": "2026-11-18T12:30:38.052052Z",
+    "congestionRisk": 0.2824550726597616,
+    "congestionPredicted": false,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 42,
+    "inputFeaturesJson": "{\"util_max\":1.0,\"icu_delay_mean\":6.319091199999999,\"icu_jitter_std\":0.03147587021917409,\"icu_delay_std\":0.03320038054239753,\"icu_delay_p95\":6.46075,\"icu_jitter_mean\":0.08644137234697306,\"icu_loss_mean\":0.0,\"guest_throughput_mean\":2.599608608077361,\"util_std\":0.3150113136340385,\"window_size\":10,\"util_mean\":0.6144332358438527,\"icu_loss_max\":0.0,\"lab_throughput_mean\":3.1283595125786112,\"queue_backlog_mean\":63111.1,\"queue_backlog_max\":197216.0}"
+  },
+  {
+    "id": 689,
+    "experimentId": 52,
+    "predictedAt": "2026-11-18T12:30:37.000758Z",
+    "congestionRisk": 0.4088136532646746,
+    "congestionPredicted": false,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 75,
+    "inputFeaturesJson": "{\"util_max\":1.0,\"icu_delay_mean\":6.3166433999999985,\"icu_jitter_std\":0.030468206170283983,\"icu_delay_std\":0.03178456906173201,\"icu_delay_p95\":6.468500000000001,\"icu_jitter_mean\":0.09018473570689516,\"icu_loss_mean\":0.0,\"guest_throughput_mean\":2.692594967553465,\"util_std\":0.32172415923475073,\"window_size\":10,\"util_mean\":0.6781714158903698,\"icu_loss_max\":0.0,\"lab_throughput_mean\":3.6446843017198063,\"queue_backlog_mean\":85533.8,\"queue_backlog_max\":229011.0}"
+  },
+  {
+    "id": 688,
+    "experimentId": 52,
+    "predictedAt": "2026-11-18T12:30:35.913775Z",
+    "congestionRisk": 0.23843062498602519,
+    "congestionPredicted": false,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 45,
+    "inputFeaturesJson": "{\"util_max\":1.0,\"icu_delay_mean\":6.3041187999999995,\"icu_jitter_std\":0.010324618211204006,\"icu_delay_std\":0.029921321952079794,\"icu_delay_p95\":6.4586749999999995,\"icu_jitter_mean\":0.08046682414879751,\"icu_loss_mean\":0.0,\"guest_throughput_mean\":2.896487275226547,\"util_std\":0.3121227903668112,\"window_size\":10,\"util_mean\":0.7449683371079402,\"icu_loss_max\":0.0,\"lab_throughput_mean\":4.173591776785417,\"queue_backlog_mean\":114869.3,\"queue_backlog_max\":298413.0}"
+  },
+  {
+    "id": 687,
+    "experimentId": 52,
+    "predictedAt": "2026-11-18T12:30:34.860038Z",
+    "congestionRisk": 0.22199644523397588,
+    "congestionPredicted": false,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 58,
+    "inputFeaturesJson": "{\"util_max\":1.0,\"icu_delay_mean\":6.295442199999999,\"icu_jitter_std\":0.010450716579819528,\"icu_delay_std\":0.033484037814457336,\"icu_delay_p95\":6.454725000000001,\"icu_jitter_mean\":0.08020234188010272,\"icu_loss_mean\":0.0,\"guest_throughput_mean\":3.0731580565840435,\"util_std\":0.29004152179998277,\"window_size\":10,\"util_mean\":0.8099418791715992,\"icu_loss_max\":0.0,\"lab_throughput_mean\":4.6945818152034295,\"queue_backlog_mean\":141149.3,\"queue_backlog_max\":298413.0}"
+  },
+  {
+    "id": 686,
+    "experimentId": 52,
+    "predictedAt": "2026-11-18T12:30:33.795285Z",
+    "congestionRisk": 0.2702801820776103,
+    "congestionPredicted": false,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 56,
+    "inputFeaturesJson": "{\"util_max\":1.0,\"icu_delay_mean\":6.288041,\"icu_jitter_std\":0.0109145337602389,\"icu_delay_std\":0.03211838636357686,\"icu_delay_p95\":6.455724999999999,\"icu_jitter_mean\":0.08258929119626468,\"icu_loss_mean\":0.0,\"guest_throughput_mean\":3.221803342506729,\"util_std\":0.24784102386092507,\"window_size\":10,\"util_mean\":0.8755236120881694,\"icu_loss_max\":0.0,\"lab_throughput_mean\":5.218371521648857,\"queue_backlog_mean\":160751.4,\"queue_backlog_max\":298413.0}"
+  },
+  {
+    "id": 685,
+    "experimentId": 52,
+    "predictedAt": "2026-11-18T12:30:32.732167Z",
+    "congestionRisk": 0.33643623918566157,
+    "congestionPredicted": false,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 58,
+    "inputFeaturesJson": "{\"util_max\":1.0,\"icu_delay_mean\":6.278103799999999,\"icu_jitter_std\":0.01253600146019223,\"icu_delay_std\":0.04620891551594778,\"icu_delay_p95\":6.44765,\"icu_jitter_mean\":0.0817209839193341,\"icu_loss_mean\":0.0,\"guest_throughput_mean\":3.3620394662168893,\"util_std\":0.17315501208652812,\"window_size\":10,\"util_mean\":0.9414881889561284,\"icu_loss_max\":0.0,\"lab_throughput_mean\":5.742775887160278,\"queue_backlog_mean\":177141.5,\"queue_backlog_max\":298413.0}"
+  },
+  {
+    "id": 684,
+    "experimentId": 52,
+    "predictedAt": "2026-11-18T12:30:31.667184Z",
+    "congestionRisk": 0.7830538927888401,
+    "congestionPredicted": true,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 49,
+    "inputFeaturesJson": "{\"util_max\":1.0,\"icu_delay_mean\":6.272128999999999,\"icu_jitter_std\":0.015592751912564337,\"icu_delay_std\":0.04579673157115039,\"icu_delay_p95\":6.434925,\"icu_jitter_mean\":0.07800242860946136,\"icu_loss_mean\":0.0,\"guest_throughput_mean\":3.5199070877499863,\"util_std\":9.125226112876545E-4,\"window_size\":10,\"util_mean\":0.9992852015155418,\"icu_loss_max\":0.0,\"lab_throughput_mean\":6.29725008583942,\"queue_backlog_mean\":192099.0,\"queue_backlog_max\":298413.0}"
+  },
+  {
+    "id": 683,
+    "experimentId": 52,
+    "predictedAt": "2026-11-18T12:30:30.578743Z",
+    "congestionRisk": 0.7730538927888401,
+    "congestionPredicted": true,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 49,
+    "inputFeaturesJson": "{\"util_max\":1.0,\"icu_delay_mean\":6.2671366,\"icu_jitter_std\":0.018436213891468146,\"icu_delay_std\":0.049085370635658855,\"icu_delay_p95\":6.427775,\"icu_jitter_mean\":0.07540269297378285,\"icu_loss_mean\":0.0,\"guest_throughput_mean\":3.5227049132055703,\"util_std\":8.456087831790391E-4,\"window_size\":10,\"util_mean\":0.9994723202681961,\"icu_loss_max\":0.0,\"lab_throughput_mean\":6.297207951605343,\"queue_backlog_mean\":189979.4,\"queue_backlog_max\":298413.0}"
+  },
+  {
+    "id": 682,
+    "experimentId": 52,
+    "predictedAt": "2026-11-18T12:30:29.516429Z",
+    "congestionRisk": 0.7042217483828359,
+    "congestionPredicted": true,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 51,
+    "inputFeaturesJson": "{\"util_max\":1.0,\"icu_delay_mean\":6.2559892,\"icu_jitter_std\":0.018396461779608794,\"icu_delay_std\":0.05308390807165576,\"icu_delay_p95\":6.4114,\"icu_jitter_mean\":0.07117069121939194,\"icu_loss_mean\":0.0,\"guest_throughput_mean\":3.5376942755395135,\"util_std\":8.456087831790391E-4,\"window_size\":10,\"util_mean\":0.9994723202681961,\"icu_loss_max\":0.0,\"lab_throughput_mean\":6.298333049250962,\"queue_backlog_mean\":187205.9,\"queue_backlog_max\":298413.0}"
+  },
+  {
+    "id": 681,
+    "experimentId": 52,
+    "predictedAt": "2026-11-18T12:30:28.456339Z",
+    "congestionRisk": 0.7149459471433245,
+    "congestionPredicted": true,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 68,
+    "inputFeaturesJson": "{\"util_max\":1.0,\"icu_delay_mean\":6.2389718,\"icu_jitter_std\":0.018969933706256784,\"icu_delay_std\":0.048345764062221554,\"icu_delay_p95\":6.385199999999999,\"icu_jitter_mean\":0.06725259443345825,\"icu_loss_mean\":0.0,\"guest_throughput_mean\":3.600102191068403,\"util_std\":8.253754304332281E-4,\"window_size\":10,\"util_mean\":0.9994947105677234,\"icu_loss_max\":0.0,\"lab_throughput_mean\":6.297528706891494,\"queue_backlog_mean\":182385.8,\"queue_backlog_max\":298413.0}"
+  },
+  {
+    "id": 680,
+    "experimentId": 52,
+    "predictedAt": "2026-11-18T12:30:27.377207Z",
+    "congestionRisk": 0.568274745483474,
+    "congestionPredicted": false,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 51,
+    "inputFeaturesJson": "{\"util_max\":1.0,\"icu_delay_mean\":6.2473924,\"icu_jitter_std\":0.02194613377823724,\"icu_delay_std\":0.06394303568520956,\"icu_delay_p95\":6.424474999999999,\"icu_jitter_mean\":0.07013152041166174,\"icu_loss_mean\":0.0,\"guest_throughput_mean\":3.517000033432012,\"util_std\":0.11190125166050964,\"window_size\":10,\"util_mean\":0.9621391224889886,\"icu_loss_max\":0.0,\"lab_throughput_mean\":6.055450116410068,\"queue_backlog_mean\":168767.8,\"queue_backlog_max\":298413.0}"
+  },
+  {
+    "id": 679,
+    "experimentId": 52,
+    "predictedAt": "2026-11-18T12:30:26.318882Z",
+    "congestionRisk": 0.3905174695324143,
+    "congestionPredicted": false,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 54,
+    "inputFeaturesJson": "{\"util_max\":1.0,\"icu_delay_mean\":6.2394792,\"icu_jitter_std\":0.02000514751572383,\"icu_delay_std\":0.05859333715841742,\"icu_delay_p95\":6.40575,\"icu_jitter_mean\":0.0659464432087953,\"icu_loss_mean\":0.0,\"guest_throughput_mean\":3.4110791279953903,\"util_std\":0.2158227613589242,\"window_size\":10,\"util_mean\":0.8964480787953388,\"icu_loss_max\":0.0,\"lab_throughput_mean\":5.53308804803237,\"queue_backlog_mean\":145890.9,\"queue_backlog_max\":298413.0}"
+  },
+  {
+    "id": 678,
+    "experimentId": 52,
+    "predictedAt": "2026-11-18T12:30:25.258007Z",
+    "congestionRisk": 0.43576754322695005,
+    "congestionPredicted": false,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 44,
+    "inputFeaturesJson": "{\"util_max\":1.0,\"icu_delay_mean\":6.238292199999999,\"icu_jitter_std\":0.019636932385395916,\"icu_delay_std\":0.05844064808983539,\"icu_delay_p95\":6.398149999999999,\"icu_jitter_mean\":0.06379696163920755,\"icu_loss_mean\":0.0,\"guest_throughput_mean\":3.20839018990914,\"util_std\":0.26847404598948665,\"window_size\":10,\"util_mean\":0.830485095643201,\"icu_loss_max\":0.0,\"lab_throughput_mean\":5.005189100214094,\"queue_backlog_mean\":116225.2,\"queue_backlog_max\":262800.0}"
+  },
+  {
+    "id": 677,
+    "experimentId": 52,
+    "predictedAt": "2026-11-18T12:30:24.207824Z",
+    "congestionRisk": 0.556235030946954,
+    "congestionPredicted": false,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 45,
+    "inputFeaturesJson": "{\"util_max\":1.0,\"icu_delay_mean\":6.2453924,\"icu_jitter_std\":0.020842934629817237,\"icu_delay_std\":0.06277956438714727,\"icu_delay_p95\":6.3976,\"icu_jitter_mean\":0.06524984826994512,\"icu_loss_mean\":0.0,\"guest_throughput_mean\":3.0290670147431387,\"util_std\":0.2981029034848391,\"window_size\":10,\"util_mean\":0.7645334200088809,\"icu_loss_max\":0.0,\"lab_throughput_mean\":4.481155235889686,\"queue_backlog_mean\":90120.8,\"queue_backlog_max\":198801.0}"
+  },
+  {
+    "id": 676,
+    "experimentId": 52,
+    "predictedAt": "2026-11-18T12:30:23.156705Z",
+    "congestionRisk": 0.3517932570192845,
+    "congestionPredicted": false,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 199,
+    "inputFeaturesJson": "{\"util_max\":1.0,\"icu_delay_mean\":6.277104200000001,\"icu_jitter_std\":0.039130947288349247,\"icu_delay_std\":0.08070251851063877,\"icu_delay_p95\":6.4149,\"icu_jitter_mean\":0.0765122157003231,\"icu_loss_mean\":0.0,\"guest_throughput_mean\":2.7378326030399096,\"util_std\":0.31075180143755615,\"window_size\":10,\"util_mean\":0.6327925662697071,\"icu_loss_max\":0.0,\"lab_throughput_mean\":3.432967040622914,\"queue_backlog_mean\":54332.2,\"queue_backlog_max\":152349.0}"
+  },
+  {
+    "id": 675,
+    "experimentId": 52,
+    "predictedAt": "2026-11-18T12:30:21.896792Z",
+    "congestionRisk": 0.4666274563982949,
+    "congestionPredicted": false,
+    "modelVersion": "fallback-threshold-v1",
+    "predictionSource": "FALLBACK_TIMEOUT",
+    "mlLatencyMs": null,
+    "inputFeaturesJson": "{\"util_max\":1.0,\"icu_delay_mean\":6.307626000000001,\"icu_jitter_std\":0.041173593803043626,\"icu_delay_std\":0.0858880807888964,\"icu_delay_p95\":6.441275,\"icu_jitter_mean\":0.0767662357781547,\"icu_loss_mean\":0.0,\"guest_throughput_mean\":2.2231349937278466,\"util_std\":0.29921314894251044,\"window_size\":10,\"util_mean\":0.4666274563982949,\"icu_loss_max\":0.0,\"lab_throughput_mean\":2.27464391854146,\"queue_backlog_mean\":26793.0,\"queue_backlog_max\":107890.0}"
+  }
+]

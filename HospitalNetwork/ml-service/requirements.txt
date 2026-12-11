@@ -1,0 +1,6 @@
+# Runtime uses Ubuntu 24.04 packages installed by simulation/setup_ubuntu.sh.
+# For a separate venv, install these libraries and retrain the model there.
+scikit-learn>=1.3,<2
+joblib>=1.3,<2
+numpy>=1.24,<3
+matplotlib>=3.6,<4

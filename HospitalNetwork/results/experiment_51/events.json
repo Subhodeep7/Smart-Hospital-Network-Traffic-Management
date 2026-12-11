@@ -1,0 +1,14 @@
+[
+  {
+    "id": 120,
+    "experimentId": 51,
+    "appliedAt": "2026-11-18T12:29:36.394983Z",
+    "previousProfile": "BASELINE",
+    "newProfile": "STATIC_HTB",
+    "triggerReason": "EXPERIMENT_START",
+    "triggerRiskScore": null,
+    "interfaceName": "s1-eth4",
+    "success": true,
+    "errorMessage": null
+  }
+]

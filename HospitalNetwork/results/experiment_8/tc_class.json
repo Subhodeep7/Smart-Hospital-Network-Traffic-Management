@@ -1,0 +1,12 @@
+class htb 1:1 root rate 10Mbit ceil 10Mbit burst 1600b cburst 1600b 
+ Sent 47861372 bytes 39914 pkt (dropped 0, overlimits 2587 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 0 borrowed: 0 giants: 0
+ tokens: -4929 ctokens: -4929
+
+class htb 1:30 parent 1:1 leaf 30: prio 0 rate 10Mbit ceil 10Mbit burst 1600b cburst 1600b 
+ Sent 47861372 bytes 39914 pkt (dropped 43, overlimits 17954 requeues 0) 
+ backlog 242b 1p requeues 0
+ lended: 29595 borrowed: 0 giants: 0
+ tokens: -4929 ctokens: -4929
+

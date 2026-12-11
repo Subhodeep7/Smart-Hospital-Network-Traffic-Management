@@ -1,0 +1,762 @@
+[
+  {
+    "id": 151,
+    "experimentId": 15,
+    "predictedAt": "2026-10-15T08:12:39.620165Z",
+    "congestionRisk": 0.807791100867168,
+    "congestionPredicted": true,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 50
+  },
+  {
+    "id": 150,
+    "experimentId": 15,
+    "predictedAt": "2026-10-15T08:12:38.567373Z",
+    "congestionRisk": 0.8311600264370713,
+    "congestionPredicted": true,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 68
+  },
+  {
+    "id": 149,
+    "experimentId": 15,
+    "predictedAt": "2026-10-15T08:12:37.496212Z",
+    "congestionRisk": 0.8186691088165798,
+    "congestionPredicted": true,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 54
+  },
+  {
+    "id": 148,
+    "experimentId": 15,
+    "predictedAt": "2026-10-15T08:12:36.439531Z",
+    "congestionRisk": 0.8404544365670091,
+    "congestionPredicted": true,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 57
+  },
+  {
+    "id": 147,
+    "experimentId": 15,
+    "predictedAt": "2026-10-15T08:12:35.379117Z",
+    "congestionRisk": 0.8203799679132828,
+    "congestionPredicted": true,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 58
+  },
+  {
+    "id": 146,
+    "experimentId": 15,
+    "predictedAt": "2026-10-15T08:12:34.318891Z",
+    "congestionRisk": 0.8780588792638123,
+    "congestionPredicted": true,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 56
+  },
+  {
+    "id": 145,
+    "experimentId": 15,
+    "predictedAt": "2026-10-15T08:12:33.258826Z",
+    "congestionRisk": 0.8495822190993748,
+    "congestionPredicted": true,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 50
+  },
+  {
+    "id": 144,
+    "experimentId": 15,
+    "predictedAt": "2026-10-15T08:12:32.206719Z",
+    "congestionRisk": 0.8477979623606854,
+    "congestionPredicted": true,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 50
+  },
+  {
+    "id": 143,
+    "experimentId": 15,
+    "predictedAt": "2026-10-15T08:12:31.154011Z",
+    "congestionRisk": 0.8880083934015413,
+    "congestionPredicted": true,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 54
+  },
+  {
+    "id": 142,
+    "experimentId": 15,
+    "predictedAt": "2026-10-15T08:12:30.098254Z",
+    "congestionRisk": 0.8416538598703724,
+    "congestionPredicted": true,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 39
+  },
+  {
+    "id": 141,
+    "experimentId": 15,
+    "predictedAt": "2026-10-15T08:12:29.056524Z",
+    "congestionRisk": 0.841587910053072,
+    "congestionPredicted": true,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 56
+  },
+  {
+    "id": 140,
+    "experimentId": 15,
+    "predictedAt": "2026-10-15T08:12:27.997927Z",
+    "congestionRisk": 0.861398544662659,
+    "congestionPredicted": true,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 50
+  },
+  {
+    "id": 139,
+    "experimentId": 15,
+    "predictedAt": "2026-10-15T08:12:26.944178Z",
+    "congestionRisk": 0.8460207270299749,
+    "congestionPredicted": true,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 74
+  },
+  {
+    "id": 138,
+    "experimentId": 15,
+    "predictedAt": "2026-10-15T08:12:25.866753Z",
+    "congestionRisk": 0.8659986652721513,
+    "congestionPredicted": true,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 54
+  },
+  {
+    "id": 137,
+    "experimentId": 15,
+    "predictedAt": "2026-10-15T08:12:24.810019Z",
+    "congestionRisk": 0.8523390997705513,
+    "congestionPredicted": true,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 54
+  },
+  {
+    "id": 136,
+    "experimentId": 15,
+    "predictedAt": "2026-10-15T08:12:23.753501Z",
+    "congestionRisk": 0.9285661679862528,
+    "congestionPredicted": true,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 55
+  },
+  {
+    "id": 135,
+    "experimentId": 15,
+    "predictedAt": "2026-10-15T08:12:22.694066Z",
+    "congestionRisk": 0.8857770738788738,
+    "congestionPredicted": true,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 61
+  },
+  {
+    "id": 134,
+    "experimentId": 15,
+    "predictedAt": "2026-10-15T08:12:21.628696Z",
+    "congestionRisk": 0.8813455620790109,
+    "congestionPredicted": true,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 47
+  },
+  {
+    "id": 133,
+    "experimentId": 15,
+    "predictedAt": "2026-10-15T08:12:20.578341Z",
+    "congestionRisk": 0.8764802018867013,
+    "congestionPredicted": true,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 65
+  },
+  {
+    "id": 132,
+    "experimentId": 15,
+    "predictedAt": "2026-10-15T08:12:19.510578Z",
+    "congestionRisk": 0.8615807253311171,
+    "congestionPredicted": true,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 50
+  },
+  {
+    "id": 131,
+    "experimentId": 15,
+    "predictedAt": "2026-10-15T08:12:18.457632Z",
+    "congestionRisk": 0.34302989139238,
+    "congestionPredicted": false,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 60
+  },
+  {
+    "id": 130,
+    "experimentId": 15,
+    "predictedAt": "2026-10-15T08:12:17.394160Z",
+    "congestionRisk": 0.4808640476837454,
+    "congestionPredicted": false,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 38
+  },
+  {
+    "id": 129,
+    "experimentId": 15,
+    "predictedAt": "2026-10-15T08:12:16.353206Z",
+    "congestionRisk": 0.44858482312556675,
+    "congestionPredicted": false,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 46
+  },
+  {
+    "id": 128,
+    "experimentId": 15,
+    "predictedAt": "2026-10-15T08:12:15.304229Z",
+    "congestionRisk": 0.46017658824580765,
+    "congestionPredicted": false,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 58
+  },
+  {
+    "id": 127,
+    "experimentId": 15,
+    "predictedAt": "2026-10-15T08:12:14.240763Z",
+    "congestionRisk": 0.4602699406235003,
+    "congestionPredicted": false,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 57
+  },
+  {
+    "id": 126,
+    "experimentId": 15,
+    "predictedAt": "2026-10-15T08:12:13.180852Z",
+    "congestionRisk": 0.45042517963410433,
+    "congestionPredicted": false,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 53
+  },
+  {
+    "id": 125,
+    "experimentId": 15,
+    "predictedAt": "2026-10-15T08:12:12.125422Z",
+    "congestionRisk": 0.5346947662750767,
+    "congestionPredicted": false,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 67
+  },
+  {
+    "id": 124,
+    "experimentId": 15,
+    "predictedAt": "2026-10-15T08:12:11.055566Z",
+    "congestionRisk": 0.6157216662294627,
+    "congestionPredicted": false,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 49
+  },
+  {
+    "id": 123,
+    "experimentId": 15,
+    "predictedAt": "2026-10-15T08:12:10.003163Z",
+    "congestionRisk": 0.6125165561871235,
+    "congestionPredicted": false,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 46
+  },
+  {
+    "id": 122,
+    "experimentId": 15,
+    "predictedAt": "2026-10-15T08:12:08.952822Z",
+    "congestionRisk": 0.8153503052076435,
+    "congestionPredicted": true,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 55
+  },
+  {
+    "id": 121,
+    "experimentId": 15,
+    "predictedAt": "2026-10-15T08:12:07.894625Z",
+    "congestionRisk": 0.8284290089113472,
+    "congestionPredicted": true,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 50
+  },
+  {
+    "id": 120,
+    "experimentId": 15,
+    "predictedAt": "2026-10-15T08:12:06.841903Z",
+    "congestionRisk": 0.8329884239067488,
+    "congestionPredicted": true,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 76
+  },
+  {
+    "id": 119,
+    "experimentId": 15,
+    "predictedAt": "2026-10-15T08:12:05.762516Z",
+    "congestionRisk": 0.8385179903504629,
+    "congestionPredicted": true,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 36
+  },
+  {
+    "id": 118,
+    "experimentId": 15,
+    "predictedAt": "2026-10-15T08:12:04.724463Z",
+    "congestionRisk": 0.8554421276104526,
+    "congestionPredicted": true,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 116
+  },
+  {
+    "id": 117,
+    "experimentId": 15,
+    "predictedAt": "2026-10-15T08:12:03.601716Z",
+    "congestionRisk": 0.8176324406043369,
+    "congestionPredicted": true,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 76
+  },
+  {
+    "id": 116,
+    "experimentId": 15,
+    "predictedAt": "2026-10-15T08:12:02.519922Z",
+    "congestionRisk": 0.8250793553021158,
+    "congestionPredicted": true,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 109
+  },
+  {
+    "id": 115,
+    "experimentId": 15,
+    "predictedAt": "2026-10-15T08:12:01.408053Z",
+    "congestionRisk": 0.8507584892710621,
+    "congestionPredicted": true,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 47
+  },
+  {
+    "id": 114,
+    "experimentId": 15,
+    "predictedAt": "2026-10-15T08:12:00.358043Z",
+    "congestionRisk": 0.7426686879497306,
+    "congestionPredicted": true,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 46
+  },
+  {
+    "id": 113,
+    "experimentId": 15,
+    "predictedAt": "2026-10-15T08:11:59.309750Z",
+    "congestionRisk": 0.8381539283413781,
+    "congestionPredicted": true,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 50
+  },
+  {
+    "id": 112,
+    "experimentId": 15,
+    "predictedAt": "2026-10-15T08:11:58.255866Z",
+    "congestionRisk": 0.812789181665547,
+    "congestionPredicted": true,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 137
+  },
+  {
+    "id": 111,
+    "experimentId": 15,
+    "predictedAt": "2026-10-15T08:11:57.115580Z",
+    "congestionRisk": 0.7935422666701455,
+    "congestionPredicted": true,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 80
+  },
+  {
+    "id": 110,
+    "experimentId": 15,
+    "predictedAt": "2026-10-15T08:11:56.030270Z",
+    "congestionRisk": 0.8235422666701453,
+    "congestionPredicted": true,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 40
+  },
+  {
+    "id": 109,
+    "experimentId": 15,
+    "predictedAt": "2026-10-15T08:11:54.987940Z",
+    "congestionRisk": 0.8235422666701454,
+    "congestionPredicted": true,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 48
+  },
+  {
+    "id": 108,
+    "experimentId": 15,
+    "predictedAt": "2026-10-15T08:11:53.937378Z",
+    "congestionRisk": 0.8040805842430376,
+    "congestionPredicted": true,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 53
+  },
+  {
+    "id": 107,
+    "experimentId": 15,
+    "predictedAt": "2026-10-15T08:11:52.880402Z",
+    "congestionRisk": 0.8118727920352454,
+    "congestionPredicted": true,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 135
+  },
+  {
+    "id": 106,
+    "experimentId": 15,
+    "predictedAt": "2026-10-15T08:11:51.741045Z",
+    "congestionRisk": 0.8423634239067487,
+    "congestionPredicted": true,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 37
+  },
+  {
+    "id": 105,
+    "experimentId": 15,
+    "predictedAt": "2026-10-15T08:11:50.700267Z",
+    "congestionRisk": 0.8420339026817051,
+    "congestionPredicted": true,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 112
+  },
+  {
+    "id": 104,
+    "experimentId": 15,
+    "predictedAt": "2026-10-15T08:11:49.582741Z",
+    "congestionRisk": 0.8485850061130287,
+    "congestionPredicted": true,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 39
+  },
+  {
+    "id": 103,
+    "experimentId": 15,
+    "predictedAt": "2026-10-15T08:11:48.541347Z",
+    "congestionRisk": 0.8687541136012851,
+    "congestionPredicted": true,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 46
+  },
+  {
+    "id": 102,
+    "experimentId": 15,
+    "predictedAt": "2026-10-15T08:11:47.491741Z",
+    "congestionRisk": 0.8716736082384989,
+    "congestionPredicted": true,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 31
+  },
+  {
+    "id": 101,
+    "experimentId": 15,
+    "predictedAt": "2026-10-15T08:11:46.457356Z",
+    "congestionRisk": 0.8534367784475576,
+    "congestionPredicted": true,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 137
+  },
+  {
+    "id": 100,
+    "experimentId": 15,
+    "predictedAt": "2026-10-15T08:11:45.316227Z",
+    "congestionRisk": 0.8267242784991098,
+    "congestionPredicted": true,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 60
+  },
+  {
+    "id": 99,
+    "experimentId": 15,
+    "predictedAt": "2026-10-15T08:11:44.250773Z",
+    "congestionRisk": 0.8431072572225139,
+    "congestionPredicted": true,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 53
+  },
+  {
+    "id": 98,
+    "experimentId": 15,
+    "predictedAt": "2026-10-15T08:11:43.193512Z",
+    "congestionRisk": 0.8363087092946577,
+    "congestionPredicted": true,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 61
+  },
+  {
+    "id": 97,
+    "experimentId": 15,
+    "predictedAt": "2026-10-15T08:11:42.128997Z",
+    "congestionRisk": 0.8263087092946577,
+    "congestionPredicted": true,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 110
+  },
+  {
+    "id": 96,
+    "experimentId": 15,
+    "predictedAt": "2026-10-15T08:11:41.013778Z",
+    "congestionRisk": 0.8220508189671469,
+    "congestionPredicted": true,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 51
+  },
+  {
+    "id": 95,
+    "experimentId": 15,
+    "predictedAt": "2026-10-15T08:11:39.961214Z",
+    "congestionRisk": 0.8144376213539494,
+    "congestionPredicted": true,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 38
+  },
+  {
+    "id": 94,
+    "experimentId": 15,
+    "predictedAt": "2026-10-15T08:11:38.920310Z",
+    "congestionRisk": 0.6341525970047571,
+    "congestionPredicted": false,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 54
+  },
+  {
+    "id": 93,
+    "experimentId": 15,
+    "predictedAt": "2026-10-15T08:11:37.862630Z",
+    "congestionRisk": 0.6131255794440554,
+    "congestionPredicted": false,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 66
+  },
+  {
+    "id": 92,
+    "experimentId": 15,
+    "predictedAt": "2026-10-15T08:11:36.792310Z",
+    "congestionRisk": 0.512038539256086,
+    "congestionPredicted": false,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 65
+  },
+  {
+    "id": 91,
+    "experimentId": 15,
+    "predictedAt": "2026-10-15T08:11:35.724526Z",
+    "congestionRisk": 0.4317957267083944,
+    "congestionPredicted": false,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 83
+  },
+  {
+    "id": 90,
+    "experimentId": 15,
+    "predictedAt": "2026-10-15T08:11:34.639143Z",
+    "congestionRisk": 0.4707626631591254,
+    "congestionPredicted": false,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 86
+  },
+  {
+    "id": 89,
+    "experimentId": 15,
+    "predictedAt": "2026-10-15T08:11:33.550807Z",
+    "congestionRisk": 0.47884094011300277,
+    "congestionPredicted": false,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 56
+  },
+  {
+    "id": 88,
+    "experimentId": 15,
+    "predictedAt": "2026-10-15T08:11:32.492181Z",
+    "congestionRisk": 0.5135892028121297,
+    "congestionPredicted": false,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 122
+  },
+  {
+    "id": 87,
+    "experimentId": 15,
+    "predictedAt": "2026-10-15T08:11:31.368005Z",
+    "congestionRisk": 0.4895223236615574,
+    "congestionPredicted": false,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 53
+  },
+  {
+    "id": 86,
+    "experimentId": 15,
+    "predictedAt": "2026-10-15T08:11:30.312507Z",
+    "congestionRisk": 0.465284553293407,
+    "congestionPredicted": false,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 67
+  },
+  {
+    "id": 85,
+    "experimentId": 15,
+    "predictedAt": "2026-10-15T08:11:29.242497Z",
+    "congestionRisk": 0.4407140532500353,
+    "congestionPredicted": false,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 38
+  },
+  {
+    "id": 84,
+    "experimentId": 15,
+    "predictedAt": "2026-10-15T08:11:28.202008Z",
+    "congestionRisk": 0.8597544293861192,
+    "congestionPredicted": true,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 61
+  },
+  {
+    "id": 83,
+    "experimentId": 15,
+    "predictedAt": "2026-10-15T08:11:27.138175Z",
+    "congestionRisk": 0.8381193790780256,
+    "congestionPredicted": true,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 57
+  },
+  {
+    "id": 82,
+    "experimentId": 15,
+    "predictedAt": "2026-10-15T08:11:26.078282Z",
+    "congestionRisk": 0.8426016218351,
+    "congestionPredicted": true,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 46
+  },
+  {
+    "id": 81,
+    "experimentId": 15,
+    "predictedAt": "2026-10-15T08:11:25.029594Z",
+    "congestionRisk": 0.8159682505237322,
+    "congestionPredicted": true,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 72
+  },
+  {
+    "id": 80,
+    "experimentId": 15,
+    "predictedAt": "2026-10-15T08:11:23.927036Z",
+    "congestionRisk": 0.8164600639478472,
+    "congestionPredicted": true,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 51
+  },
+  {
+    "id": 79,
+    "experimentId": 15,
+    "predictedAt": "2026-10-15T08:11:22.873002Z",
+    "congestionRisk": 0.7938224420395578,
+    "congestionPredicted": true,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 69
+  },
+  {
+    "id": 78,
+    "experimentId": 15,
+    "predictedAt": "2026-10-15T08:11:21.800943Z",
+    "congestionRisk": 0.7983465531695599,
+    "congestionPredicted": true,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 72
+  },
+  {
+    "id": 77,
+    "experimentId": 15,
+    "predictedAt": "2026-10-15T08:11:20.726347Z",
+    "congestionRisk": 0.5397581750554681,
+    "congestionPredicted": false,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 49
+  },
+  {
+    "id": 76,
+    "experimentId": 15,
+    "predictedAt": "2026-10-15T08:11:19.673094Z",
+    "congestionRisk": 0.47244025249832655,
+    "congestionPredicted": false,
+    "modelVersion": "rf-0908c3ea88",
+    "predictionSource": "ML_SERVICE",
+    "mlLatencyMs": 62
+  }
+]

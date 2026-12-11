@@ -1,0 +1,91 @@
+-----------------------------------------------------------
+Server listening on 5202 (test #1)
+-----------------------------------------------------------
+Accepted connection from 10.0.0.3, port 46652
+[  7] local 10.0.0.4 port 5202 connected to 10.0.0.3 port 46660
+[ ID] Interval           Transfer     Bitrate
+[  7]   0.00-1.00   sec   240 KBytes  1.97 Mbits/sec                  
+[  7]   1.00-2.00   sec   244 KBytes  2.00 Mbits/sec                  
+[  7]   2.00-3.00   sec   245 KBytes  2.01 Mbits/sec                  
+[  7]   3.00-4.00   sec   245 KBytes  2.01 Mbits/sec                  
+[  7]   4.00-5.00   sec   243 KBytes  1.99 Mbits/sec                  
+[  7]   5.00-6.00   sec   245 KBytes  2.01 Mbits/sec                  
+[  7]   6.00-7.00   sec   244 KBytes  2.00 Mbits/sec                  
+[  7]   7.00-8.00   sec   244 KBytes  2.00 Mbits/sec                  
+[  7]   8.00-9.00   sec   245 KBytes  2.01 Mbits/sec                  
+[  7]   9.00-10.00  sec   244 KBytes  2.00 Mbits/sec                  
+[  iperf3: the client has terminated
+7]  10.00-11.00  sec   244 KBytes  2.00 Mbits/sec                  
+[  7]  11.00-12.00  sec   245 KBytes  2.01 Mbits/sec                  
+[  7]  11.00-12.00  sec   245 KBytes  2.01 Mbits/sec                  
+- - - - - - - - - - - - - - - - - - - - - - - - -
+[ ID] Interval           Transfer     Bitrate
+[  7]   0.00-12.00  sec  2.95 MBytes  2.07 Mbits/sec                  receiver
+-----------------------------------------------------------
+Server listening on 5202 (test #2)
+-----------------------------------------------------------
+Accepted connection from 10.0.0.3, port 52686
+[  7] local 10.0.0.4 port 5202 connected to 10.0.0.3 port 52698
+[ ID] Interval           Transfer     Bitrate
+[  7]   0.00-1.00   sec   674 KBytes  5.51 Mbits/sec                  
+[  7]   1.00-2.00   sec   670 KBytes  5.49 Mbits/sec                  
+[  7]   2.00-3.00   sec   562 KBytes  4.61 Mbits/sec                  
+[  7]   3.00-4.00   sec   675 KBytes  5.53 Mbits/sec                  
+[  7]   4.00-5.00   sec   513 KBytes  4.21 Mbits/sec                  
+[  7]   5.00-6.00   sec   523 KBytes  4.28 Mbits/sec                  
+[  7]   6.00-7.00   sec   520 KBytes  4.26 Mbits/sec                  
+[  7]   7.00-8.00   sec   539 KBytes  4.42 Mbits/sec                  
+[  7]   8.00-9.00   sec   546 KBytes  4.47 Mbits/sec                  
+[  7]   9.00-10.00  sec   538 KBytes  4.41 Mbits/sec                  
+[  7]  10.00-11.00  sec   552 KBytes  4.52 Mbits/sec                  
+[  7]  11.00-12.00  sec   541 KBytes  4.44 Mbits/sec                  
+[  7]  12.00-13.00  sec   533 KBytes  4.36 Mbits/sec                  
+[  7]  13.00-14.00  sec   462 KBytes  3.79 Mbits/sec                  
+[  7]  14.00-15.00  sec   422 KBytes  3.45 Mbits/sec                  
+[  7]  15.00-16.00  sec   417 KBytes  3.42 Mbits/sec                  
+[  7]  16.00-17.00  sec   422 KBytes  3.46 Mbits/sec                  
+[  7]  17.00-18.00  sec   437 KBytes  3.58 Mbits/sec                  
+[  7]  18.00-19.00  sec   449 KBytes  3.68 Mbits/sec                  
+[  7]  19.00-20.00  sec   463 KBytes  3.79 Mbits/sec                  
+[  7]  20.00-21.00  sec   509 KBytes  4.17 Mbits/sec                  
+[  7]  21.00-22.00  sec   509 KBytes  4.17 Mbits/sec                  
+[  7]  22.00-23.00  sec   518 KBytes  4.24 Mbits/sec                  
+[  7]  23.00-24.00  sec   510 KBytes  4.17 Mbits/sec                  
+[  7]  24.00-25.00  sec   503 KByiperf3: the client has terminated
+tes  4.12 Mbits/sec                  
+[  7]  25.00-26.00  sec   516 KBytes  4.23 Mbits/sec                  
+[  7]  25.00-26.00  sec   516 KBytes  4.23 Mbits/sec                  
+- - - - - - - - - - - - - - - - - - - - - - - - -
+[ ID] Interval           Transfer     Bitrate
+[  7]   0.00-26.00  sec  13.6 MBytes  4.39 Mbits/sec                  receiver
+-----------------------------------------------------------
+Server listening on 5202 (test #3)
+-----------------------------------------------------------
+Accepted connection from 10.0.0.3, port 55926
+[  7] local 10.0.0.4 port 5202 connected to 10.0.0.3 port 55938
+[ ID] Interval           Transfer     Bitrate
+[  7]   0.00-1.00   sec   240 KBytes  1.97 Mbits/sec                  
+[  7]   1.00-2.00   sec   244 KBytes  2.00 Mbits/sec                  
+[  7]   2.00-3.00   sec   244 KBytes  2.00 Mbits/sec                  
+[  7]   3.00-4.00   sec   245 KBytes  2.01 Mbits/sec                  
+[  7]   4.00-5.00   sec   244 KBytes  2.00 Mbits/sec                  
+[  7]   5.00-6.00   sec   245 KBytes  2.01 Mbits/sec                  
+[  7]   6.00-7.00   sec   245 KBytes  2.01 Mbits/sec                  
+[  7]   7.00-8.00   sec   243 KBytes  1.99 Mbits/sec                  
+[  7]   8.00-9.00   sec   245 KBytes  2.01 Mbits/sec                  
+[  7]   9.00-10.00  sec   244 KBytes  2.00 Mbits/sec                  
+[  7]  10.00-11.00  sec   244 KBytes  2.00 Mbits/sec                  
+[  7]  11.00-12.00  sec   245 KBytes  2.01 Mbits/sec                  
+[  7]  12.00-13.00  sec   244 KBytes  2.00 Mbits/sec                  
+[  7]  13.00-14.00  sec   245 KBytes  2.01 Mbits/sec                  
+[  7]  14.00-15.00  sec   243 KBytes  1.99 Mbits/sec                  
+[  7]  15.00-16.00  sec   245 KBytes  2.01 Mbits/sec                  
+[  7]  16.00-17.00  sec   244 KBytes  2.00 Mbits/sec                  
+[  7]  17.00-18.00iperf3: interrupt - the server has terminated
+  sec   245 KBytes  2.01 Mbits/sec                  
+[  7]  18.00-19.00  sec   244 KBytes  2.00 Mbits/sec                  
+[  7]  19.00-20.00  sec   244 KBytes  2.00 Mbits/sec                  
+[  7]  20.00-20.62  sec   151 KBytes  2.00 Mbits/sec                  
+- - - - - - - - - - - - - - - - - - - - - - - - -
+[ ID] Interval           Transfer     Bitrate
+[  7]   0.00-20.62  sec  4.91 MBytes  2.00 Mbits/sec                  receiver

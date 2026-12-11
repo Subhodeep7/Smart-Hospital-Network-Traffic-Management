@@ -1,0 +1,2227 @@
+{
+  "packets": [
+    {
+      "sequence": 11124,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027625599572,
+      "receivedUs": 1795027625605742,
+      "delayMs": 6.1695
+    },
+    {
+      "sequence": 11125,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027625607574,
+      "receivedUs": 1795027625613785,
+      "delayMs": 6.21125
+    },
+    {
+      "sequence": 11126,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027625615574,
+      "receivedUs": 1795027625621814,
+      "delayMs": 6.24
+    },
+    {
+      "sequence": 11127,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027625623574,
+      "receivedUs": 1795027625629848,
+      "delayMs": 6.274
+    },
+    {
+      "sequence": 11128,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027625631573,
+      "receivedUs": 1795027625637727,
+      "delayMs": 6.15425
+    },
+    {
+      "sequence": 11129,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027625639572,
+      "receivedUs": 1795027625645738,
+      "delayMs": 6.1655
+    },
+    {
+      "sequence": 11130,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027625647572,
+      "receivedUs": 1795027625653728,
+      "delayMs": 6.15575
+    },
+    {
+      "sequence": 11131,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027625655572,
+      "receivedUs": 1795027625661710,
+      "delayMs": 6.1385
+    },
+    {
+      "sequence": 11132,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027625663605,
+      "receivedUs": 1795027625669722,
+      "delayMs": 6.1165
+    },
+    {
+      "sequence": 11133,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027625671573,
+      "receivedUs": 1795027625677703,
+      "delayMs": 6.13
+    },
+    {
+      "sequence": 11134,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027625679574,
+      "receivedUs": 1795027625685792,
+      "delayMs": 6.21775
+    },
+    {
+      "sequence": 11135,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027625687573,
+      "receivedUs": 1795027625693771,
+      "delayMs": 6.198
+    },
+    {
+      "sequence": 11136,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027625695573,
+      "receivedUs": 1795027625701754,
+      "delayMs": 6.18125
+    },
+    {
+      "sequence": 11137,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027625703573,
+      "receivedUs": 1795027625709852,
+      "delayMs": 6.27925
+    },
+    {
+      "sequence": 11138,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027625711573,
+      "receivedUs": 1795027625717756,
+      "delayMs": 6.1835
+    },
+    {
+      "sequence": 11139,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027625719574,
+      "receivedUs": 1795027625725791,
+      "delayMs": 6.217
+    },
+    {
+      "sequence": 11140,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027625727574,
+      "receivedUs": 1795027625733806,
+      "delayMs": 6.2315
+    },
+    {
+      "sequence": 11141,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027625735574,
+      "receivedUs": 1795027625741868,
+      "delayMs": 6.2935
+    },
+    {
+      "sequence": 11142,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027625743572,
+      "receivedUs": 1795027625749746,
+      "delayMs": 6.174
+    },
+    {
+      "sequence": 11143,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027625751573,
+      "receivedUs": 1795027625757755,
+      "delayMs": 6.182
+    },
+    {
+      "sequence": 11144,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027625759574,
+      "receivedUs": 1795027625765736,
+      "delayMs": 6.16175
+    },
+    {
+      "sequence": 11145,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027625767572,
+      "receivedUs": 1795027625773724,
+      "delayMs": 6.15225
+    },
+    {
+      "sequence": 11146,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027625775573,
+      "receivedUs": 1795027625781746,
+      "delayMs": 6.1735
+    },
+    {
+      "sequence": 11147,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027625783572,
+      "receivedUs": 1795027625789739,
+      "delayMs": 6.16675
+    },
+    {
+      "sequence": 11148,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027625791573,
+      "receivedUs": 1795027625797745,
+      "delayMs": 6.17225
+    },
+    {
+      "sequence": 11149,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027625799572,
+      "receivedUs": 1795027625805735,
+      "delayMs": 6.16275
+    },
+    {
+      "sequence": 11150,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027625807572,
+      "receivedUs": 1795027625813732,
+      "delayMs": 6.15975
+    },
+    {
+      "sequence": 11151,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027625815572,
+      "receivedUs": 1795027625821736,
+      "delayMs": 6.16375
+    },
+    {
+      "sequence": 11152,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027625823573,
+      "receivedUs": 1795027625829737,
+      "delayMs": 6.16375
+    },
+    {
+      "sequence": 11153,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027625831572,
+      "receivedUs": 1795027625837717,
+      "delayMs": 6.145
+    },
+    {
+      "sequence": 11154,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027625839572,
+      "receivedUs": 1795027625845715,
+      "delayMs": 6.143
+    },
+    {
+      "sequence": 11155,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027625847573,
+      "receivedUs": 1795027625853864,
+      "delayMs": 6.291
+    },
+    {
+      "sequence": 11156,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027625855573,
+      "receivedUs": 1795027625861806,
+      "delayMs": 6.2335
+    },
+    {
+      "sequence": 11157,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027625863572,
+      "receivedUs": 1795027625869731,
+      "delayMs": 6.15925
+    },
+    {
+      "sequence": 11158,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027625871573,
+      "receivedUs": 1795027625877820,
+      "delayMs": 6.2465
+    },
+    {
+      "sequence": 11159,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027625879573,
+      "receivedUs": 1795027625885906,
+      "delayMs": 6.33325
+    },
+    {
+      "sequence": 11160,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027625887573,
+      "receivedUs": 1795027625893812,
+      "delayMs": 6.2385
+    },
+    {
+      "sequence": 11161,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027625895572,
+      "receivedUs": 1795027625901741,
+      "delayMs": 6.169
+    },
+    {
+      "sequence": 11162,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027625903572,
+      "receivedUs": 1795027625909706,
+      "delayMs": 6.1345
+    },
+    {
+      "sequence": 11163,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027625911571,
+      "receivedUs": 1795027625917721,
+      "delayMs": 6.15025
+    },
+    {
+      "sequence": 11164,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027625919573,
+      "receivedUs": 1795027625925732,
+      "delayMs": 6.1595
+    },
+    {
+      "sequence": 11165,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027625927573,
+      "receivedUs": 1795027625933857,
+      "delayMs": 6.28425
+    },
+    {
+      "sequence": 11166,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027625935573,
+      "receivedUs": 1795027625941775,
+      "delayMs": 6.202
+    },
+    {
+      "sequence": 11167,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027625943574,
+      "receivedUs": 1795027625949740,
+      "delayMs": 6.16625
+    },
+    {
+      "sequence": 11168,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027625951573,
+      "receivedUs": 1795027625957784,
+      "delayMs": 6.2115
+    },
+    {
+      "sequence": 11169,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027625959572,
+      "receivedUs": 1795027625965722,
+      "delayMs": 6.15
+    },
+    {
+      "sequence": 11170,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027625967572,
+      "receivedUs": 1795027625973706,
+      "delayMs": 6.1345
+    },
+    {
+      "sequence": 11171,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027625975572,
+      "receivedUs": 1795027625981786,
+      "delayMs": 6.214
+    },
+    {
+      "sequence": 11172,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027625983574,
+      "receivedUs": 1795027625989828,
+      "delayMs": 6.25375
+    },
+    {
+      "sequence": 11173,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027625991572,
+      "receivedUs": 1795027625997733,
+      "delayMs": 6.16075
+    },
+    {
+      "sequence": 11174,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027625999572,
+      "receivedUs": 1795027626005701,
+      "delayMs": 6.12875
+    },
+    {
+      "sequence": 11175,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626007572,
+      "receivedUs": 1795027626013716,
+      "delayMs": 6.14425
+    },
+    {
+      "sequence": 11176,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626015572,
+      "receivedUs": 1795027626021724,
+      "delayMs": 6.1515
+    },
+    {
+      "sequence": 11177,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626023573,
+      "receivedUs": 1795027626029708,
+      "delayMs": 6.13525
+    },
+    {
+      "sequence": 11178,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626031573,
+      "receivedUs": 1795027626037689,
+      "delayMs": 6.116
+    },
+    {
+      "sequence": 11179,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626039572,
+      "receivedUs": 1795027626045760,
+      "delayMs": 6.18775
+    },
+    {
+      "sequence": 11180,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626047573,
+      "receivedUs": 1795027626053810,
+      "delayMs": 6.23725
+    },
+    {
+      "sequence": 11181,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626055573,
+      "receivedUs": 1795027626061756,
+      "delayMs": 6.18325
+    },
+    {
+      "sequence": 11182,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626063573,
+      "receivedUs": 1795027626069738,
+      "delayMs": 6.16475
+    },
+    {
+      "sequence": 11183,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626071572,
+      "receivedUs": 1795027626077805,
+      "delayMs": 6.23325
+    },
+    {
+      "sequence": 11184,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626079573,
+      "receivedUs": 1795027626085802,
+      "delayMs": 6.2295
+    },
+    {
+      "sequence": 11185,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626087573,
+      "receivedUs": 1795027626093794,
+      "delayMs": 6.22125
+    },
+    {
+      "sequence": 11186,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626095573,
+      "receivedUs": 1795027626101768,
+      "delayMs": 6.19525
+    },
+    {
+      "sequence": 11187,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626103573,
+      "receivedUs": 1795027626109756,
+      "delayMs": 6.183
+    },
+    {
+      "sequence": 11188,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626111572,
+      "receivedUs": 1795027626117723,
+      "delayMs": 6.151
+    },
+    {
+      "sequence": 11189,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626119573,
+      "receivedUs": 1795027626125777,
+      "delayMs": 6.20425
+    },
+    {
+      "sequence": 11190,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626127573,
+      "receivedUs": 1795027626133725,
+      "delayMs": 6.152
+    },
+    {
+      "sequence": 11191,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626135573,
+      "receivedUs": 1795027626141800,
+      "delayMs": 6.2265
+    },
+    {
+      "sequence": 11192,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626143574,
+      "receivedUs": 1795027626149846,
+      "delayMs": 6.272
+    },
+    {
+      "sequence": 11193,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626151573,
+      "receivedUs": 1795027626157779,
+      "delayMs": 6.20625
+    },
+    {
+      "sequence": 11194,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626159572,
+      "receivedUs": 1795027626165764,
+      "delayMs": 6.192
+    },
+    {
+      "sequence": 11195,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626167573,
+      "receivedUs": 1795027626173806,
+      "delayMs": 6.23275
+    },
+    {
+      "sequence": 11196,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626175572,
+      "receivedUs": 1795027626181757,
+      "delayMs": 6.185
+    },
+    {
+      "sequence": 11197,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626183573,
+      "receivedUs": 1795027626189901,
+      "delayMs": 6.328
+    },
+    {
+      "sequence": 11198,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626191572,
+      "receivedUs": 1795027626197882,
+      "delayMs": 6.3105
+    },
+    {
+      "sequence": 11199,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626199573,
+      "receivedUs": 1795027626205708,
+      "delayMs": 6.135
+    },
+    {
+      "sequence": 11200,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626207573,
+      "receivedUs": 1795027626213766,
+      "delayMs": 6.1925
+    },
+    {
+      "sequence": 11201,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626215574,
+      "receivedUs": 1795027626221748,
+      "delayMs": 6.174
+    },
+    {
+      "sequence": 11202,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626223572,
+      "receivedUs": 1795027626229804,
+      "delayMs": 6.2315
+    },
+    {
+      "sequence": 11203,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626231575,
+      "receivedUs": 1795027626237808,
+      "delayMs": 6.23325
+    },
+    {
+      "sequence": 11204,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626239575,
+      "receivedUs": 1795027626245873,
+      "delayMs": 6.298
+    },
+    {
+      "sequence": 11205,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626247575,
+      "receivedUs": 1795027626253882,
+      "delayMs": 6.30725
+    },
+    {
+      "sequence": 11206,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626255576,
+      "receivedUs": 1795027626261983,
+      "delayMs": 6.40675
+    },
+    {
+      "sequence": 11207,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626263573,
+      "receivedUs": 1795027626269780,
+      "delayMs": 6.207
+    },
+    {
+      "sequence": 11208,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626271573,
+      "receivedUs": 1795027626277706,
+      "delayMs": 6.1325
+    },
+    {
+      "sequence": 11209,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626279572,
+      "receivedUs": 1795027626285774,
+      "delayMs": 6.2015
+    },
+    {
+      "sequence": 11210,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626287572,
+      "receivedUs": 1795027626293770,
+      "delayMs": 6.19825
+    },
+    {
+      "sequence": 11211,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626295574,
+      "receivedUs": 1795027626301874,
+      "delayMs": 6.2995
+    },
+    {
+      "sequence": 11212,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626303574,
+      "receivedUs": 1795027626309982,
+      "delayMs": 6.4075
+    },
+    {
+      "sequence": 11213,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626311574,
+      "receivedUs": 1795027626317821,
+      "delayMs": 6.247
+    },
+    {
+      "sequence": 11214,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626319574,
+      "receivedUs": 1795027626325760,
+      "delayMs": 6.18625
+    },
+    {
+      "sequence": 11215,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626327574,
+      "receivedUs": 1795027626333786,
+      "delayMs": 6.212
+    },
+    {
+      "sequence": 11216,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626335573,
+      "receivedUs": 1795027626341768,
+      "delayMs": 6.19525
+    },
+    {
+      "sequence": 11217,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626343572,
+      "receivedUs": 1795027626349743,
+      "delayMs": 6.17125
+    },
+    {
+      "sequence": 11218,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626351574,
+      "receivedUs": 1795027626357822,
+      "delayMs": 6.24825
+    },
+    {
+      "sequence": 11219,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626359573,
+      "receivedUs": 1795027626365783,
+      "delayMs": 6.20975
+    },
+    {
+      "sequence": 11220,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626367572,
+      "receivedUs": 1795027626373716,
+      "delayMs": 6.144
+    },
+    {
+      "sequence": 11221,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626375572,
+      "receivedUs": 1795027626381888,
+      "delayMs": 6.31575
+    },
+    {
+      "sequence": 11222,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626383573,
+      "receivedUs": 1795027626389871,
+      "delayMs": 6.29775
+    },
+    {
+      "sequence": 11223,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626391574,
+      "receivedUs": 1795027626397960,
+      "delayMs": 6.386
+    },
+    {
+      "sequence": 11224,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626399577,
+      "receivedUs": 1795027626406019,
+      "delayMs": 6.442
+    },
+    {
+      "sequence": 11225,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626407574,
+      "receivedUs": 1795027626413918,
+      "delayMs": 6.3435
+    },
+    {
+      "sequence": 11226,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626415574,
+      "receivedUs": 1795027626421770,
+      "delayMs": 6.1955
+    },
+    {
+      "sequence": 11227,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626423572,
+      "receivedUs": 1795027626429719,
+      "delayMs": 6.14725
+    },
+    {
+      "sequence": 11228,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626431572,
+      "receivedUs": 1795027626437770,
+      "delayMs": 6.19775
+    },
+    {
+      "sequence": 11229,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626439574,
+      "receivedUs": 1795027626445955,
+      "delayMs": 6.38075
+    },
+    {
+      "sequence": 11230,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626447575,
+      "receivedUs": 1795027626454159,
+      "delayMs": 6.584
+    },
+    {
+      "sequence": 11231,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626455574,
+      "receivedUs": 1795027626462038,
+      "delayMs": 6.4635
+    },
+    {
+      "sequence": 11232,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626463572,
+      "receivedUs": 1795027626469766,
+      "delayMs": 6.19425
+    },
+    {
+      "sequence": 11233,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626471572,
+      "receivedUs": 1795027626477772,
+      "delayMs": 6.1995
+    },
+    {
+      "sequence": 11234,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626479573,
+      "receivedUs": 1795027626485780,
+      "delayMs": 6.20675
+    },
+    {
+      "sequence": 11235,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626487572,
+      "receivedUs": 1795027626493759,
+      "delayMs": 6.187
+    },
+    {
+      "sequence": 11236,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626495573,
+      "receivedUs": 1795027626501742,
+      "delayMs": 6.16875
+    },
+    {
+      "sequence": 11237,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626503573,
+      "receivedUs": 1795027626509792,
+      "delayMs": 6.21875
+    },
+    {
+      "sequence": 11238,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626511573,
+      "receivedUs": 1795027626517796,
+      "delayMs": 6.22275
+    },
+    {
+      "sequence": 11239,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626519583,
+      "receivedUs": 1795027626525815,
+      "delayMs": 6.232
+    },
+    {
+      "sequence": 11240,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626527572,
+      "receivedUs": 1795027626533782,
+      "delayMs": 6.20975
+    },
+    {
+      "sequence": 11241,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626535572,
+      "receivedUs": 1795027626541792,
+      "delayMs": 6.22025
+    },
+    {
+      "sequence": 11242,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626543574,
+      "receivedUs": 1795027626550013,
+      "delayMs": 6.43875
+    },
+    {
+      "sequence": 11243,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626551573,
+      "receivedUs": 1795027626557847,
+      "delayMs": 6.274
+    },
+    {
+      "sequence": 11244,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626559572,
+      "receivedUs": 1795027626565728,
+      "delayMs": 6.156
+    },
+    {
+      "sequence": 11245,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626567571,
+      "receivedUs": 1795027626573833,
+      "delayMs": 6.262
+    },
+    {
+      "sequence": 11246,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626575572,
+      "receivedUs": 1795027626581841,
+      "delayMs": 6.269
+    },
+    {
+      "sequence": 11247,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626583572,
+      "receivedUs": 1795027626589764,
+      "delayMs": 6.192
+    },
+    {
+      "sequence": 11248,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626591573,
+      "receivedUs": 1795027626597780,
+      "delayMs": 6.2075
+    },
+    {
+      "sequence": 11249,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626599574,
+      "receivedUs": 1795027626605724,
+      "delayMs": 6.1505
+    },
+    {
+      "sequence": 11250,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626607573,
+      "receivedUs": 1795027626613758,
+      "delayMs": 6.1845
+    },
+    {
+      "sequence": 11251,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626615573,
+      "receivedUs": 1795027626621889,
+      "delayMs": 6.31625
+    },
+    {
+      "sequence": 11252,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626623573,
+      "receivedUs": 1795027626629792,
+      "delayMs": 6.21875
+    },
+    {
+      "sequence": 11253,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626631573,
+      "receivedUs": 1795027626637750,
+      "delayMs": 6.17675
+    },
+    {
+      "sequence": 11254,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626639572,
+      "receivedUs": 1795027626645754,
+      "delayMs": 6.18175
+    },
+    {
+      "sequence": 11255,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626647572,
+      "receivedUs": 1795027626653740,
+      "delayMs": 6.168
+    },
+    {
+      "sequence": 11256,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626655573,
+      "receivedUs": 1795027626661920,
+      "delayMs": 6.347
+    },
+    {
+      "sequence": 11257,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626663573,
+      "receivedUs": 1795027626669738,
+      "delayMs": 6.16525
+    },
+    {
+      "sequence": 11258,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626671572,
+      "receivedUs": 1795027626677738,
+      "delayMs": 6.16575
+    },
+    {
+      "sequence": 11259,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626679572,
+      "receivedUs": 1795027626685730,
+      "delayMs": 6.15825
+    },
+    {
+      "sequence": 11260,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626687573,
+      "receivedUs": 1795027626693814,
+      "delayMs": 6.2415
+    },
+    {
+      "sequence": 11261,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626695574,
+      "receivedUs": 1795027626701876,
+      "delayMs": 6.3015
+    },
+    {
+      "sequence": 11262,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626703574,
+      "receivedUs": 1795027626709876,
+      "delayMs": 6.302
+    },
+    {
+      "sequence": 11263,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626711575,
+      "receivedUs": 1795027626717814,
+      "delayMs": 6.23875
+    },
+    {
+      "sequence": 11264,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626719573,
+      "receivedUs": 1795027626725750,
+      "delayMs": 6.17725
+    },
+    {
+      "sequence": 11265,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626727572,
+      "receivedUs": 1795027626733766,
+      "delayMs": 6.19425
+    },
+    {
+      "sequence": 11266,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626735573,
+      "receivedUs": 1795027626741796,
+      "delayMs": 6.22325
+    },
+    {
+      "sequence": 11267,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626743572,
+      "receivedUs": 1795027626749784,
+      "delayMs": 6.2125
+    },
+    {
+      "sequence": 11268,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626751574,
+      "receivedUs": 1795027626757766,
+      "delayMs": 6.1915
+    },
+    {
+      "sequence": 11269,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626759575,
+      "receivedUs": 1795027626765853,
+      "delayMs": 6.27825
+    },
+    {
+      "sequence": 11270,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626767573,
+      "receivedUs": 1795027626773917,
+      "delayMs": 6.344
+    },
+    {
+      "sequence": 11271,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626775573,
+      "receivedUs": 1795027626781802,
+      "delayMs": 6.22925
+    },
+    {
+      "sequence": 11272,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626783573,
+      "receivedUs": 1795027626789726,
+      "delayMs": 6.15325
+    },
+    {
+      "sequence": 11273,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626791573,
+      "receivedUs": 1795027626797744,
+      "delayMs": 6.17075
+    },
+    {
+      "sequence": 11274,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626799572,
+      "receivedUs": 1795027626805722,
+      "delayMs": 6.1495
+    },
+    {
+      "sequence": 11275,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626807573,
+      "receivedUs": 1795027626813792,
+      "delayMs": 6.219
+    },
+    {
+      "sequence": 11276,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626815573,
+      "receivedUs": 1795027626821777,
+      "delayMs": 6.204
+    },
+    {
+      "sequence": 11277,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626823572,
+      "receivedUs": 1795027626829762,
+      "delayMs": 6.19
+    },
+    {
+      "sequence": 11278,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626831572,
+      "receivedUs": 1795027626837739,
+      "delayMs": 6.167
+    },
+    {
+      "sequence": 11279,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626839573,
+      "receivedUs": 1795027626845726,
+      "delayMs": 6.15275
+    },
+    {
+      "sequence": 11280,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626847572,
+      "receivedUs": 1795027626853789,
+      "delayMs": 6.21675
+    },
+    {
+      "sequence": 11281,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626855575,
+      "receivedUs": 1795027626861776,
+      "delayMs": 6.20075
+    },
+    {
+      "sequence": 11282,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626863574,
+      "receivedUs": 1795027626869895,
+      "delayMs": 6.32125
+    },
+    {
+      "sequence": 11283,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626871574,
+      "receivedUs": 1795027626877783,
+      "delayMs": 6.209
+    },
+    {
+      "sequence": 11284,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626879573,
+      "receivedUs": 1795027626885797,
+      "delayMs": 6.224
+    },
+    {
+      "sequence": 11285,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626887574,
+      "receivedUs": 1795027626893854,
+      "delayMs": 6.27975
+    },
+    {
+      "sequence": 11286,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626895574,
+      "receivedUs": 1795027626901824,
+      "delayMs": 6.25025
+    },
+    {
+      "sequence": 11287,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626903574,
+      "receivedUs": 1795027626909873,
+      "delayMs": 6.29925
+    },
+    {
+      "sequence": 11288,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626911574,
+      "receivedUs": 1795027626917814,
+      "delayMs": 6.2405
+    },
+    {
+      "sequence": 11289,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626919574,
+      "receivedUs": 1795027626925897,
+      "delayMs": 6.32275
+    },
+    {
+      "sequence": 11290,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626927573,
+      "receivedUs": 1795027626933728,
+      "delayMs": 6.15475
+    },
+    {
+      "sequence": 11291,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626935572,
+      "receivedUs": 1795027626941740,
+      "delayMs": 6.1685
+    },
+    {
+      "sequence": 11292,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626943573,
+      "receivedUs": 1795027626949798,
+      "delayMs": 6.22475
+    },
+    {
+      "sequence": 11293,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626951574,
+      "receivedUs": 1795027626957814,
+      "delayMs": 6.2395
+    },
+    {
+      "sequence": 11294,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626959575,
+      "receivedUs": 1795027626965816,
+      "delayMs": 6.24075
+    },
+    {
+      "sequence": 11295,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626967574,
+      "receivedUs": 1795027626973852,
+      "delayMs": 6.278
+    },
+    {
+      "sequence": 11296,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626975574,
+      "receivedUs": 1795027626981831,
+      "delayMs": 6.25675
+    },
+    {
+      "sequence": 11297,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626983573,
+      "receivedUs": 1795027626989759,
+      "delayMs": 6.18625
+    },
+    {
+      "sequence": 11298,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626991572,
+      "receivedUs": 1795027626997731,
+      "delayMs": 6.15875
+    },
+    {
+      "sequence": 11299,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027626999573,
+      "receivedUs": 1795027627005752,
+      "delayMs": 6.1785
+    },
+    {
+      "sequence": 11300,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027627007574,
+      "receivedUs": 1795027627013802,
+      "delayMs": 6.2275
+    },
+    {
+      "sequence": 11301,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027627015574,
+      "receivedUs": 1795027627021811,
+      "delayMs": 6.23725
+    },
+    {
+      "sequence": 11302,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027627023575,
+      "receivedUs": 1795027627029748,
+      "delayMs": 6.1725
+    },
+    {
+      "sequence": 11303,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027627031572,
+      "receivedUs": 1795027627037754,
+      "delayMs": 6.1825
+    },
+    {
+      "sequence": 11304,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027627039573,
+      "receivedUs": 1795027627045751,
+      "delayMs": 6.17825
+    },
+    {
+      "sequence": 11305,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027627047573,
+      "receivedUs": 1795027627053770,
+      "delayMs": 6.19725
+    },
+    {
+      "sequence": 11306,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027627055574,
+      "receivedUs": 1795027627061808,
+      "delayMs": 6.234
+    },
+    {
+      "sequence": 11307,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027627063573,
+      "receivedUs": 1795027627069847,
+      "delayMs": 6.27375
+    },
+    {
+      "sequence": 11308,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027627071574,
+      "receivedUs": 1795027627077798,
+      "delayMs": 6.224
+    },
+    {
+      "sequence": 11309,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027627079573,
+      "receivedUs": 1795027627085761,
+      "delayMs": 6.188
+    },
+    {
+      "sequence": 11310,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027627087574,
+      "receivedUs": 1795027627093850,
+      "delayMs": 6.2755
+    },
+    {
+      "sequence": 11311,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027627095573,
+      "receivedUs": 1795027627101766,
+      "delayMs": 6.1925
+    },
+    {
+      "sequence": 11312,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027627103573,
+      "receivedUs": 1795027627109765,
+      "delayMs": 6.192
+    },
+    {
+      "sequence": 11313,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027627111624,
+      "receivedUs": 1795027627118076,
+      "delayMs": 6.4525
+    },
+    {
+      "sequence": 11314,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027627119574,
+      "receivedUs": 1795027627125794,
+      "delayMs": 6.22
+    },
+    {
+      "sequence": 11315,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027627127573,
+      "receivedUs": 1795027627133825,
+      "delayMs": 6.25225
+    },
+    {
+      "sequence": 11316,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027627135574,
+      "receivedUs": 1795027627141771,
+      "delayMs": 6.19675
+    },
+    {
+      "sequence": 11317,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027627143573,
+      "receivedUs": 1795027627149745,
+      "delayMs": 6.17225
+    },
+    {
+      "sequence": 11318,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027627151573,
+      "receivedUs": 1795027627157818,
+      "delayMs": 6.24475
+    },
+    {
+      "sequence": 11319,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027627159575,
+      "receivedUs": 1795027627165766,
+      "delayMs": 6.1915
+    },
+    {
+      "sequence": 11320,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027627167575,
+      "receivedUs": 1795027627173800,
+      "delayMs": 6.2245
+    },
+    {
+      "sequence": 11321,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027627175575,
+      "receivedUs": 1795027627181776,
+      "delayMs": 6.2005
+    },
+    {
+      "sequence": 11322,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027627183573,
+      "receivedUs": 1795027627189771,
+      "delayMs": 6.19775
+    },
+    {
+      "sequence": 11323,
+      "class": "ICU",
+      "source": "10.0.0.1",
+      "sentUs": 1795027627191572,
+      "receivedUs": 1795027627197844,
+      "delayMs": 6.2715
+    }
+  ],
+  "windows": [
+    {
+      "windowStart": "2026-11-18T18:45:36Z",
+      "icuDelayP50Ms": 6.44775,
+      "icuPayloadMbps": 0.0768
+    },
+    {
+      "windowStart": "2026-11-18T18:45:37Z",
+      "icuDelayP50Ms": 6.23075,
+      "icuPayloadMbps": 0.2
+    },
+    {
+      "windowStart": "2026-11-18T18:45:38Z",
+      "icuDelayP50Ms": 6.22475,
+      "icuPayloadMbps": 0.2
+    },
+    {
+      "windowStart": "2026-11-18T18:45:39Z",
+      "icuDelayP50Ms": 6.213,
+      "icuPayloadMbps": 0.2
+    },
+    {
+      "windowStart": "2026-11-18T18:45:40Z",
+      "icuDelayP50Ms": 6.204,
+      "icuPayloadMbps": 0.2
+    },
+    {
+      "windowStart": "2026-11-18T18:45:41Z",
+      "icuDelayP50Ms": 6.263,
+      "icuPayloadMbps": 0.2
+    },
+    {
+      "windowStart": "2026-11-18T18:45:42Z",
+      "icuDelayP50Ms": 6.22975,
+      "icuPayloadMbps": 0.2
+    },
+    {
+      "windowStart": "2026-11-18T18:45:43Z",
+      "icuDelayP50Ms": 6.276,
+      "icuPayloadMbps": 0.2
+    },
+    {
+      "windowStart": "2026-11-18T18:45:44Z",
+      "icuDelayP50Ms": 6.252,
+      "icuPayloadMbps": 0.2
+    },
+    {
+      "windowStart": "2026-11-18T18:45:45Z",
+      "icuDelayP50Ms": 6.25225,
+      "icuPayloadMbps": 0.2
+    },
+    {
+      "windowStart": "2026-11-18T18:45:46Z",
+      "icuDelayP50Ms": 6.23125,
+      "icuPayloadMbps": 0.2
+    },
+    {
+      "windowStart": "2026-11-18T18:45:47Z",
+      "icuDelayP50Ms": 6.25675,
+      "icuPayloadMbps": 0.2
+    },
+    {
+      "windowStart": "2026-11-18T18:45:48Z",
+      "icuDelayP50Ms": 6.2845,
+      "icuPayloadMbps": 0.2
+    },
+    {
+      "windowStart": "2026-11-18T18:45:49Z",
+      "icuDelayP50Ms": 6.269,
+      "icuPayloadMbps": 0.2
+    },
+    {
+      "windowStart": "2026-11-18T18:45:50Z",
+      "icuDelayP50Ms": 6.254,
+      "icuPayloadMbps": 0.2
+    },
+    {
+      "windowStart": "2026-11-18T18:45:51Z",
+      "icuDelayP50Ms": 6.24775,
+      "icuPayloadMbps": 0.2
+    },
+    {
+      "windowStart": "2026-11-18T18:45:52Z",
+      "icuDelayP50Ms": 6.214,
+      "icuPayloadMbps": 0.2
+    },
+    {
+      "windowStart": "2026-11-18T18:45:53Z",
+      "icuDelayP50Ms": 6.26125,
+      "icuPayloadMbps": 0.2
+    },
+    {
+      "windowStart": "2026-11-18T18:45:54Z",
+      "icuDelayP50Ms": 6.2535,
+      "icuPayloadMbps": 0.2
+    },
+    {
+      "windowStart": "2026-11-18T18:45:55Z",
+      "icuDelayP50Ms": 6.3295,
+      "icuPayloadMbps": 0.2
+    },
+    {
+      "windowStart": "2026-11-18T18:45:56Z",
+      "icuDelayP50Ms": 6.322,
+      "icuPayloadMbps": 0.2
+    },
+    {
+      "windowStart": "2026-11-18T18:45:57Z",
+      "icuDelayP50Ms": 6.30725,
+      "icuPayloadMbps": 0.2
+    },
+    {
+      "windowStart": "2026-11-18T18:45:58Z",
+      "icuDelayP50Ms": 6.3125,
+      "icuPayloadMbps": 0.2
+    },
+    {
+      "windowStart": "2026-11-18T18:45:59Z",
+      "icuDelayP50Ms": 6.3185,
+      "icuPayloadMbps": 0.2
+    },
+    {
+      "windowStart": "2026-11-18T18:46:00Z",
+      "icuDelayP50Ms": 6.28675,
+      "icuPayloadMbps": 0.1984
+    },
+    {
+      "windowStart": "2026-11-18T18:46:01Z",
+      "icuDelayP50Ms": 6.29525,
+      "icuPayloadMbps": 0.2016
+    },
+    {
+      "windowStart": "2026-11-18T18:46:02Z",
+      "icuDelayP50Ms": 6.32,
+      "icuPayloadMbps": 0.2
+    },
+    {
+      "windowStart": "2026-11-18T18:46:03Z",
+      "icuDelayP50Ms": 6.31,
+      "icuPayloadMbps": 0.2
+    },
+    {
+      "windowStart": "2026-11-18T18:46:04Z",
+      "icuDelayP50Ms": 6.3075,
+      "icuPayloadMbps": 0.2
+    },
+    {
+      "windowStart": "2026-11-18T18:46:05Z",
+      "icuDelayP50Ms": 6.3105,
+      "icuPayloadMbps": 0.2
+    },
+    {
+      "windowStart": "2026-11-18T18:46:06Z",
+      "icuDelayP50Ms": 6.264,
+      "icuPayloadMbps": 0.2
+    },
+    {
+      "windowStart": "2026-11-18T18:46:07Z",
+      "icuDelayP50Ms": 6.25525,
+      "icuPayloadMbps": 0.2
+    },
+    {
+      "windowStart": "2026-11-18T18:46:08Z",
+      "icuDelayP50Ms": 6.334,
+      "icuPayloadMbps": 0.2
+    },
+    {
+      "windowStart": "2026-11-18T18:46:09Z",
+      "icuDelayP50Ms": 6.29225,
+      "icuPayloadMbps": 0.2
+    },
+    {
+      "windowStart": "2026-11-18T18:46:10Z",
+      "icuDelayP50Ms": 6.31875,
+      "icuPayloadMbps": 0.2
+    },
+    {
+      "windowStart": "2026-11-18T18:46:11Z",
+      "icuDelayP50Ms": 6.26775,
+      "icuPayloadMbps": 0.2
+    },
+    {
+      "windowStart": "2026-11-18T18:46:12Z",
+      "icuDelayP50Ms": 6.331,
+      "icuPayloadMbps": 0.2
+    },
+    {
+      "windowStart": "2026-11-18T18:46:13Z",
+      "icuDelayP50Ms": 6.32775,
+      "icuPayloadMbps": 0.2
+    },
+    {
+      "windowStart": "2026-11-18T18:46:14Z",
+      "icuDelayP50Ms": 6.27975,
+      "icuPayloadMbps": 0.2
+    },
+    {
+      "windowStart": "2026-11-18T18:46:15Z",
+      "icuDelayP50Ms": 6.29475,
+      "icuPayloadMbps": 0.2
+    },
+    {
+      "windowStart": "2026-11-18T18:46:16Z",
+      "icuDelayP50Ms": 6.291,
+      "icuPayloadMbps": 0.2
+    },
+    {
+      "windowStart": "2026-11-18T18:46:17Z",
+      "icuDelayP50Ms": 6.2655,
+      "icuPayloadMbps": 0.2
+    },
+    {
+      "windowStart": "2026-11-18T18:46:18Z",
+      "icuDelayP50Ms": 6.2755,
+      "icuPayloadMbps": 0.2
+    },
+    {
+      "windowStart": "2026-11-18T18:46:19Z",
+      "icuDelayP50Ms": 6.2975,
+      "icuPayloadMbps": 0.2
+    },
+    {
+      "windowStart": "2026-11-18T18:46:20Z",
+      "icuDelayP50Ms": 6.262,
+      "icuPayloadMbps": 0.2
+    },
+    {
+      "windowStart": "2026-11-18T18:46:21Z",
+      "icuDelayP50Ms": 6.2635,
+      "icuPayloadMbps": 0.2
+    },
+    {
+      "windowStart": "2026-11-18T18:46:22Z",
+      "icuDelayP50Ms": 6.335,
+      "icuPayloadMbps": 0.2
+    },
+    {
+      "windowStart": "2026-11-18T18:46:23Z",
+      "icuDelayP50Ms": 6.2975,
+      "icuPayloadMbps": 0.2
+    },
+    {
+      "windowStart": "2026-11-18T18:46:24Z",
+      "icuDelayP50Ms": 6.27,
+      "icuPayloadMbps": 0.2
+    },
+    {
+      "windowStart": "2026-11-18T18:46:25Z",
+      "icuDelayP50Ms": 6.27075,
+      "icuPayloadMbps": 0.2
+    },
+    {
+      "windowStart": "2026-11-18T18:46:26Z",
+      "icuDelayP50Ms": 6.35225,
+      "icuPayloadMbps": 0.2
+    },
+    {
+      "windowStart": "2026-11-18T18:46:27Z",
+      "icuDelayP50Ms": 6.3265,
+      "icuPayloadMbps": 0.2
+    },
+    {
+      "windowStart": "2026-11-18T18:46:28Z",
+      "icuDelayP50Ms": 6.35025,
+      "icuPayloadMbps": 0.2
+    },
+    {
+      "windowStart": "2026-11-18T18:46:29Z",
+      "icuDelayP50Ms": 6.3105,
+      "icuPayloadMbps": 0.2
+    },
+    {
+      "windowStart": "2026-11-18T18:46:30Z",
+      "icuDelayP50Ms": 6.28325,
+      "icuPayloadMbps": 0.2
+    },
+    {
+      "windowStart": "2026-11-18T18:46:31Z",
+      "icuDelayP50Ms": 6.26925,
+      "icuPayloadMbps": 0.2
+    },
+    {
+      "windowStart": "2026-11-18T18:46:32Z",
+      "icuDelayP50Ms": 6.28025,
+      "icuPayloadMbps": 0.2
+    },
+    {
+      "windowStart": "2026-11-18T18:46:33Z",
+      "icuDelayP50Ms": 6.2505,
+      "icuPayloadMbps": 0.2
+    },
+    {
+      "windowStart": "2026-11-18T18:46:34Z",
+      "icuDelayP50Ms": 6.3015,
+      "icuPayloadMbps": 0.2
+    },
+    {
+      "windowStart": "2026-11-18T18:46:35Z",
+      "icuDelayP50Ms": 6.352,
+      "icuPayloadMbps": 0.2
+    },
+    {
+      "windowStart": "2026-11-18T18:46:36Z",
+      "icuDelayP50Ms": 6.3135,
+      "icuPayloadMbps": 0.2
+    },
+    {
+      "windowStart": "2026-11-18T18:46:37Z",
+      "icuDelayP50Ms": 6.30025,
+      "icuPayloadMbps": 0.2
+    },
+    {
+      "windowStart": "2026-11-18T18:46:38Z",
+      "icuDelayP50Ms": 6.29125,
+      "icuPayloadMbps": 0.2
+    },
+    {
+      "windowStart": "2026-11-18T18:46:39Z",
+      "icuDelayP50Ms": 6.29825,
+      "icuPayloadMbps": 0.2
+    },
+    {
+      "windowStart": "2026-11-18T18:46:40Z",
+      "icuDelayP50Ms": 6.2685,
+      "icuPayloadMbps": 0.2
+    },
+    {
+      "windowStart": "2026-11-18T18:46:41Z",
+      "icuDelayP50Ms": 6.31175,
+      "icuPayloadMbps": 0.2
+    },
+    {
+      "windowStart": "2026-11-18T18:46:42Z",
+      "icuDelayP50Ms": 6.3125,
+      "icuPayloadMbps": 0.2
+    },
+    {
+      "windowStart": "2026-11-18T18:46:43Z",
+      "icuDelayP50Ms": 6.26475,
+      "icuPayloadMbps": 0.2
+    },
+    {
+      "windowStart": "2026-11-18T18:46:44Z",
+      "icuDelayP50Ms": 6.2575,
+      "icuPayloadMbps": 0.2
+    },
+    {
+      "windowStart": "2026-11-18T18:46:45Z",
+      "icuDelayP50Ms": 6.26475,
+      "icuPayloadMbps": 0.2
+    },
+    {
+      "windowStart": "2026-11-18T18:46:46Z",
+      "icuDelayP50Ms": 6.2875,
+      "icuPayloadMbps": 0.2
+    },
+    {
+      "windowStart": "2026-11-18T18:46:47Z",
+      "icuDelayP50Ms": 6.2415,
+      "icuPayloadMbps": 0.2
+    },
+    {
+      "windowStart": "2026-11-18T18:46:48Z",
+      "icuDelayP50Ms": 6.27075,
+      "icuPayloadMbps": 0.2
+    },
+    {
+      "windowStart": "2026-11-18T18:46:49Z",
+      "icuDelayP50Ms": 6.243,
+      "icuPayloadMbps": 0.2
+    },
+    {
+      "windowStart": "2026-11-18T18:46:50Z",
+      "icuDelayP50Ms": 6.27775,
+      "icuPayloadMbps": 0.2
+    },
+    {
+      "windowStart": "2026-11-18T18:46:51Z",
+      "icuDelayP50Ms": 6.269,
+      "icuPayloadMbps": 0.2
+    },
+    {
+      "windowStart": "2026-11-18T18:46:52Z",
+      "icuDelayP50Ms": 6.2245,
+      "icuPayloadMbps": 0.2
+    },
+    {
+      "windowStart": "2026-11-18T18:46:53Z",
+      "icuDelayP50Ms": 6.2395,
+      "icuPayloadMbps": 0.2
+    },
+    {
+      "windowStart": "2026-11-18T18:46:54Z",
+      "icuDelayP50Ms": 6.22825,
+      "icuPayloadMbps": 0.2
+    },
+    {
+      "windowStart": "2026-11-18T18:46:55Z",
+      "icuDelayP50Ms": 6.245,
+      "icuPayloadMbps": 0.2
+    },
+    {
+      "windowStart": "2026-11-18T18:46:56Z",
+      "icuDelayP50Ms": 6.22125,
+      "icuPayloadMbps": 0.2
+    },
+    {
+      "windowStart": "2026-11-18T18:46:57Z",
+      "icuDelayP50Ms": 6.22375,
+      "icuPayloadMbps": 0.2
+    },
+    {
+      "windowStart": "2026-11-18T18:46:58Z",
+      "icuDelayP50Ms": 6.2105,
+      "icuPayloadMbps": 0.2
+    },
+    {
+      "windowStart": "2026-11-18T18:46:59Z",
+      "icuDelayP50Ms": 6.22975,
+      "icuPayloadMbps": 0.2
+    },
+    {
+      "windowStart": "2026-11-18T18:47:00Z",
+      "icuDelayP50Ms": 6.2425,
+      "icuPayloadMbps": 0.2
+    },
+    {
+      "windowStart": "2026-11-18T18:47:01Z",
+      "icuDelayP50Ms": 6.22725,
+      "icuPayloadMbps": 0.2
+    },
+    {
+      "windowStart": "2026-11-18T18:47:02Z",
+      "icuDelayP50Ms": 6.20375,
+      "icuPayloadMbps": 0.2
+    },
+    {
+      "windowStart": "2026-11-18T18:47:03Z",
+      "icuDelayP50Ms": 6.2205,
+      "icuPayloadMbps": 0.2
+    },
+    {
+      "windowStart": "2026-11-18T18:47:04Z",
+      "icuDelayP50Ms": 6.20825,
+      "icuPayloadMbps": 0.2
+    },
+    {
+      "windowStart": "2026-11-18T18:47:05Z",
+      "icuDelayP50Ms": 6.1755,
+      "icuPayloadMbps": 0.2
+    },
+    {
+      "windowStart": "2026-11-18T18:47:06Z",
+      "icuDelayP50Ms": 6.20975,
+      "icuPayloadMbps": 0.2
+    }
+  ],
+  "received": 11323,
+  "p50Ms": 6.272,
+  "p95Ms": 6.49275,
+  "throughputMbps": 0.19793909677304997,
+  "scope": "All received ICU stream packets since collector start; UDP payload throughput",
+  "events": [
+    {
+      "sequence": 1795004953838626,
+      "class": "ICU",
+      "device": "icu-event",
+      "sentUs": 1795027546252401,
+      "synthetic": true,
+      "source": "10.0.0.1",
+      "receivedUs": 1795027546258980,
+      "delayMs": 6.579
+    },
+    {
+      "sequence": 1795004953838627,
+      "class": "ICU",
+      "device": "icu-event",
+      "sentUs": 1795027577211883,
+      "synthetic": true,
+      "source": "10.0.0.1",
+      "receivedUs": 1795027577218181,
+      "delayMs": 6.298
+    },
+    {
+      "sequence": 1795004953838628,
+      "class": "ICU",
+      "device": "icu-event",
+      "sentUs": 1795027609243432,
+      "synthetic": true,
+      "source": "10.0.0.1",
+      "receivedUs": 1795027609249694,
+      "delayMs": 6.262
+    }
+  ],
+  "sends": [
+    {
+      "sequence": 1795004953838626,
+      "class": "ICU",
+      "device": "icu-event",
+      "sentUs": 1795027546252401,
+      "synthetic": true,
+      "scheduled": true,
+      "elapsed": 9.6,
+      "status": "SENT; reception pending"
+    },
+    {
+      "sequence": 1795004953838627,
+      "class": "ICU",
+      "device": "icu-event",
+      "sentUs": 1795027577211883,
+      "synthetic": true,
+      "scheduled": true,
+      "elapsed": 40.6,
+      "status": "SENT; reception pending"
+    },
+    {
+      "sequence": 1795004953838628,
+      "class": "ICU",
+      "device": "icu-event",
+      "sentUs": 1795027609243432,
+      "synthetic": true,
+      "scheduled": true,
+      "elapsed": 72.6,
+      "status": "SENT; reception pending"
+    }
+  ],
+  "experimentId": 58,
+  "live": false,
+  "qdiscs": [
+    {
+      "kind": "htb",
+      "handle": "1:",
+      "root": true,
+      "refcnt": 13,
+      "options": {
+        "r2q": 100,
+        "default": "0x30",
+        "direct_packets_stat": 0,
+        "direct_qlen": 1000
+      },
+      "bytes": 71102131,
+      "packets": 60968,
+      "drops": 99,
+      "overlimits": 33285,
+      "requeues": 0,
+      "backlog": 0,
+      "qlen": 0
+    },
+    {
+      "kind": "netem",
+      "handle": "30:",
+      "parent": "1:30",
+      "options": {
+        "limit": 100,
+        "delay": {
+          "delay": 0.005,
+          "jitter": 0,
+          "correlation": 0
+        },
+        "ecn": false,
+        "gap": 0
+      },
+      "bytes": 30571610,
+      "packets": 22018,
+      "drops": 99,
+      "overlimits": 0,
+      "requeues": 0,
+      "backlog": 0,
+      "qlen": 0
+    },
+    {
+      "kind": "netem",
+      "handle": "10:",
+      "parent": "1:10",
+      "options": {
+        "limit": 100,
+        "delay": {
+          "delay": 0.005,
+          "jitter": 0,
+          "correlation": 0
+        },
+        "ecn": false,
+        "gap": 0
+      },
+      "bytes": 2754637,
+      "packets": 11417,
+      "drops": 0,
+      "overlimits": 0,
+      "requeues": 0,
+      "backlog": 0,
+      "qlen": 0
+    },
+    {
+      "kind": "netem",
+      "handle": "20:",
+      "parent": "1:20",
+      "options": {
+        "limit": 100,
+        "delay": {
+          "delay": 0.005,
+          "jitter": 0,
+          "correlation": 0
+        },
+        "ecn": false,
+        "gap": 0
+      },
+      "bytes": 37775884,
+      "packets": 27533,
+      "drops": 0,
+      "overlimits": 0,
+      "requeues": 0,
+      "backlog": 0,
+      "qlen": 0
+    }
+  ],
+  "classes": "class htb 1:1 root rate 10Mbit ceil 10Mbit burst 1600b cburst 1600b \n Sent 71102131 bytes 60968 pkt (dropped 0, overlimits 17547 requeues 0) \n backlog 0b 0p requeues 0\n lended: 20822 borrowed: 0 giants: 0\n tokens: 19175 ctokens: 19175\n\nclass htb 1:10 parent 1:1 leaf 10: prio 0 rate 2Mbit ceil 6Mbit burst 1600b cburst 1600b \n Sent 2754637 bytes 11417 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\n lended: 11417 borrowed: 0 giants: 0\n tokens: 84875 ctokens: 28292\n\nclass htb 1:20 parent 1:1 leaf 20: prio 1 rate 4Mbit ceil 8Mbit burst 1600b cburst 1600b \n Sent 37775884 bytes 27533 pkt (dropped 0, overlimits 9422 requeues 0) \n backlog 0b 0p requeues 0\n lended: 19112 borrowed: 8419 giants: 0\n tokens: -9827 ctokens: 5782\n\nclass htb 1:30 parent 1:1 leaf 30: prio 2 rate 500Kbit ceil 4Mbit burst 1600b cburst 1600b \n Sent 30571610 bytes 22018 pkt (dropped 99, overlimits 6316 requeues 0) \n backlog 0b 0p requeues 0\n lended: 4381 borrowed: 12403 giants: 0\n tokens: -78150 ctokens: 47937\n\n",
+  "networkVerification": {
+    "verified": true,
+    "profile": "ADAPTIVE_PROTECT",
+    "scope": "HTB rates/ceilings, leaf delay and queue limits",
+    "icuReservationMbps": 2
+  },
+  "capturedAt": "2026-11-18T18:47:07.253164+00:00"
+}

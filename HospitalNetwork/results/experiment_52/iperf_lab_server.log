@@ -1,0 +1,60 @@
+-----------------------------------------------------------
+Server listening on 5201 (test #1)
+-----------------------------------------------------------
+Accepted connection from 10.0.0.2, port 46138
+[  7] local 10.0.0.4 port 5201 connected to 10.0.0.2 port 46144
+[ ID] Interval           Transfer     Bitrate
+[  7]   0.00-1.00   sec   120 KBytes   978 Kbits/sec                  
+[  7]   1.00-2.00   sec   122 KBytes   998 Kbits/sec                  
+[  7]   2.00-3.00   sec   122 KBytes   998 Kbits/sec       iperf3: the client has terminated
+           
+[  7]   3.00-4.00   sec   123 KBytes  1.01 Mbits/sec                  
+[  7]   4.00-5.00   sec   122 KBytes   998 Kbits/sec                  
+[  7]   4.00-5.00   sec   122 KBytes   998 Kbits/sec                  
+- - - - - - - - - - - - - - - - - - - - - - - - -
+[ ID] Interval           Transfer     Bitrate
+[  7]   0.00-5.00   sec   721 KBytes  1.18 Mbits/sec                  receiver
+-----------------------------------------------------------
+Server listening on 5201 (test #2)
+-----------------------------------------------------------
+Accepted connection from 10.0.0.2, port 34442
+[  7] local 10.0.0.4 port 5201 connected to 10.0.0.2 port 34454
+[ ID] Interval           Transfer     Bitrate
+[  7]   0.00-1.00   sec   721 KBytes  5.90 Mbits/sec                  
+[  7]   1.00-2.00   sec   732 KBytes  6.00 Mbits/sec                  
+[  7]   2.00-3.00   sec   734 KBytes  6.01 Mbits/sec                  
+[  7]   3.00-4.00   sec   730 KBytes  5.99 Mbits/sec                  
+[  7]   4.00-5.00   sec   734 KBytes  6.00 Mbits/sec                  
+[  7]   5.00-6.00   sec   734 KBytes  6.01 Mbits/sec                  
+[  7]   6.00-7.00   sec   731 KBytes  5.99 Mbits/sec                  
+[  7]   7.00-8.00   sec   734 KBytes  6.01 Mbits/sec                  
+[  7]   8.00-9.00   sec   730 KBytes  5.98 Mbits/sec                  
+[  7]   9.00-10.00  sec   734 KBytes  6.01 Mbits/sec                  
+[  iperf3: the client has terminated
+7]  10.00-11.00  sec   734 KBytes  6.01 Mbits/sec                  
+[  7]  11.00-12.00  sec   731 KBytes  5.99 Mbits/sec                  
+[  7]  12.00-13.00  sec   734 KBytes  6.01 Mbits/sec                  
+[  7]  12.00-13.00  sec   734 KBytes  6.01 Mbits/sec                  
+- - - - - - - - - - - - - - - - - - - - - - - - -
+[ ID] Interval           Transfer     Bitrate
+[  7]   0.00-13.00  sec  9.74 MBytes  6.29 Mbits/sec                  receiver
+-----------------------------------------------------------
+Server listening on 5201 (test #3)
+-----------------------------------------------------------
+Accepted connection from 10.0.0.2, port 59854
+[  7] local 10.0.0.4 port 5201 connected to 10.0.0.2 port 59864
+[ ID] Interval           Transfer     Bitrate
+[  7]   0.00-1.00   sec   121 KBytes   988 Kbits/sec                  
+[  7]   1.00-2.00   sec   122 KBytes   998 Kbits/sec                  
+[  7]   2.00-3.00   sec   121 KBytes   989 Kbits/sec                  
+[  7]   3.00-4.00   sec   123 KBytes  1.01 Mbits/sec                  
+[  7]   4.00-5.00   sec   122 KBytes   999 Kbits/sec                  
+[  7]   5.00-6.00   sec   122 KBytes   998 Kbits/sec                  
+[  7]   6.00-7.00   sec   123 KBytes  1.01 Mbits/sec                  
+[  7]   7.00-8.00   sec   122 KBytes   998 Kbits/sec                  
+[  7]   8.00-9.00   sec   122 KBytes   999 Kbits/sec                  
+[  7]   9.00-9.79   sec  97.3 KBytes  1.01 Mbits/sec                  
+- -iperf3: interrupt - the server has terminated
+ - - - - - - - - - - - - - - - - - - - - - - -
+[ ID] Interval           Transfer     Bitrate
+[  7]   0.00-9.79   sec  1.17 MBytes   999 Kbits/sec                  receiver
